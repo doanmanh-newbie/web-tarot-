@@ -1,4 +1,5 @@
 import logging
+from collections.abc import Iterator
 
 from google import genai
 from google.genai import types
@@ -43,27 +44,40 @@ class GeminiInterpreter(AIInterpreter):
         self._timeout_ms = int(timeout_seconds * 1000)  # SDK tính timeout bằng mili-giây
         self._max_output_tokens = max_output_tokens
 
-    def interpret(self, question: str, spread_name: str, cards: list[CardForPrompt]) -> str:
-        config = types.GenerateContentConfig(
+    def _config(self) -> types.GenerateContentConfig:
+        return types.GenerateContentConfig(
             system_instruction=build_system_prompt(),
             temperature=0.6,  # thấp hơn để bám nghĩa lá, bớt bay bổng
             max_output_tokens=self._max_output_tokens,
             http_options=types.HttpOptions(timeout=self._timeout_ms),
         )
-        contents = build_user_prompt(question, spread_name, cards)
-        for i, model in enumerate(self._models):
-            try:
-                response = self._client.models.generate_content(model=model, contents=contents, config=config)
-                text = clean_output(response.text or "")
-                break
-            except Exception as exc:  # ranh giới với dịch vụ ngoài: bắt rộng có chủ đích
-                logger.warning("Gemini lỗi (%s): %s (code=%s)", model, type(exc).__name__, getattr(exc, "code", None))
-                if not _retryable(exc) or i == len(self._models) - 1:
-                    raise InterpretationFailed("Không gọi được dịch vụ AI") from exc
+
+    def interpret(self, question: str, spread_name: str, cards: list[CardForPrompt]) -> str:
+        text = self.finalize("".join(self.interpret_stream(question, spread_name, cards)))
         if not text:
             logger.warning("Gemini trả nội dung rỗng (có thể bị chặn bởi bộ lọc an toàn)")
             raise InterpretationFailed("AI không trả về nội dung")
         return text
+
+    def interpret_stream(self, question: str, spread_name: str, cards: list[CardForPrompt]) -> Iterator[str]:
+        config = self._config()
+        contents = build_user_prompt(question, spread_name, cards)
+        for i, model in enumerate(self._models):
+            started = False
+            try:
+                for chunk in self._client.models.generate_content_stream(model=model, contents=contents, config=config):
+                    if chunk.text:
+                        started = True
+                        yield chunk.text
+                return
+            except Exception as exc:  # ranh giới với dịch vụ ngoài: bắt rộng có chủ đích
+                logger.warning("Gemini lỗi (%s): %s (code=%s)", model, type(exc).__name__, getattr(exc, "code", None))
+                # đã gửi chữ cho người dùng thì không đổi model giữa chừng (lời giải sẽ bị ghép lệch)
+                if started or not _retryable(exc) or i == len(self._models) - 1:
+                    raise InterpretationFailed("Không gọi được dịch vụ AI") from exc
+
+    def finalize(self, text: str) -> str:
+        return clean_output(text)
 
 
 class UnconfiguredInterpreter(AIInterpreter):

@@ -41,3 +41,24 @@ export async function request(path, { method = "GET", body } = {}) {
   }
   return res.status === 204 ? null : res.json();
 }
+
+// Đọc response dạng chữ chạy dần (lời giải AI). onText nhận toàn bộ chữ đã có sau mỗi đoạn.
+// Chế độ mock không có luồng: trả false để nơi gọi dùng cách thường.
+export async function streamText(path, onText) {
+  if (USE_MOCK) return false;
+  const res = await fetch(`${BASE_URL}${path}`, {
+    method: "POST",
+    headers: authToken ? { Authorization: `Bearer ${authToken}` } : {},
+  });
+  if (!res.ok || !res.body) throw new Error(`Lỗi ${res.status}`);
+  const reader = res.body.getReader();
+  const decoder = new TextDecoder();
+  let text = "";
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    text += decoder.decode(value, { stream: true });
+    onText(text);
+  }
+  return true;
+}

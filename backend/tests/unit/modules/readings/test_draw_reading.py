@@ -3,7 +3,7 @@ from datetime import datetime, timedelta, timezone
 import pytest
 
 from app.modules.quota.domain.exceptions import DailyQuotaExceeded
-from app.modules.readings.domain.exceptions import DeckNotReady, InvalidQuestion
+from app.modules.readings.domain.exceptions import DeckNotReady, InvalidQuestion, ReadingNotFound
 from app.modules.readings.domain.reading import AIStatus
 from app.modules.spreads.domain.exceptions import SpreadNotFound
 from tests.unit.modules.readings.fakes import make_env
@@ -158,7 +158,37 @@ def test_ai_receives_keywords_and_topic_meaning_and_version_is_saved():
     assert d.reading.prompt_version == "vTest"
 
 
+def test_study_topic_uses_study_meaning():
+    env = make_env()
+    for c in env.cards.get_by_ids([1, 2, 3]):
+        c.details = {"study": {"upright": "Học vào", "reversed": "Học trước quên sau"}}
+    env.draw.execute(USER, 1, "Tôi là sinh viên. Chủ đề học tập: kỳ này có qua môn không?")
+    assert [c.topic_meaning for c in env.ai.calls[0].cards] == ["Học vào", "Học trước quên sau", "Học vào"]
+
+
 def test_no_topic_means_no_topic_meaning():
     env = make_env()
     env.draw.execute(USER, 1, "Tuần này thế nào?")
     assert all(c.topic_meaning == "" and c.keywords == "" for c in env.ai.calls[0].cards)
+
+
+def test_stream_yields_text_then_saves_it():
+    env = make_env()
+    d = env.draw.execute(USER, 1, "q", interpret=False)
+    assert "".join(env.interpret.stream(d.reading.id, USER)) == "Lời diễn giải thử nghiệm"
+    saved = env.readings.get_by_id(d.reading.id)
+    assert saved.ai_status is AIStatus.DONE and saved.ai_interpretation == "Lời diễn giải thử nghiệm"
+
+
+def test_stream_failure_marks_reading_failed():
+    env = make_env(ai_fails=True)
+    d = env.draw.execute(USER, 1, "q", interpret=False)
+    assert list(env.interpret.stream(d.reading.id, USER)) == []
+    assert env.readings.get_by_id(d.reading.id).ai_status is AIStatus.FAILED
+
+
+def test_stream_checks_owner_before_streaming():
+    env = make_env()
+    d = env.draw.execute(USER, 1, "q", interpret=False)
+    with pytest.raises(ReadingNotFound):
+        env.interpret.stream(d.reading.id, OTHER)  # lỗi ngay khi gọi, chưa cần duyệt luồng

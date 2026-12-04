@@ -1,0 +1,30 @@
+# Render Blueprint: backend FastAPI (gói free). Database là Supabase, không tạo DB trên Render.
+# Các biến sync:false Render sẽ hỏi bạn nhập khi tạo Blueprint (không lưu trong repo).
+services:
+  - type: web
+    name: tarot-api
+    runtime: python
+    plan: free
+    region: singapore
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    # Gói free không có pre-deploy command: chạy migration + seed (idempotent) mỗi lần khởi động
+    startCommand: alembic upgrade head && python -m scripts.seed_cards && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.1
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRE_MINUTES
+        value: "1440"
+      - key: AI_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        value: https://web-tarot-95dd9.web.app,https://web-tarot-95dd9.firebaseapp.com

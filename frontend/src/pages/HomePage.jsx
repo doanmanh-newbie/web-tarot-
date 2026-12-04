@@ -17,12 +17,12 @@ const fadeUp = {
   transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
 };
 
-const STATS = [["78", "lá bài"], ["22", "Ẩn Chính"], ["56", "Ẩn Phụ"], ["3", "kiểu trải"]];
 const LINKS = [["bo-bai", "Bộ bài"], ["boc-bai", "Bốc bài"], ["kieu-trai", "Kiểu trải bài"], ["hoi-dap", "Hỏi đáp"]];
 
 const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
 
-function Hero() {
+function Hero({ spreadCount }) {
+  const stats = [["78", "lá bài"], ["22", "Ẩn Chính"], ["56", "Ẩn Phụ"], ...(spreadCount ? [[String(spreadCount), "kiểu trải"]] : [])];
   return (
     <section id="top" className="hero">
       <motion.div className="hero-copy" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}>
@@ -38,7 +38,7 @@ function Hero() {
           <Link className="btn-ghost" to="/hoi-bai">Hỏi Ngay</Link>
         </div>
         <dl className="hero-stats">
-          {STATS.map(([n, label]) => (
+          {stats.map(([n, label]) => (
             <div key={label}>
               <dt>{n}</dt>
               <dd>{label}</dd>
@@ -60,11 +60,7 @@ function Hero() {
   );
 }
 
-function SpreadsGuide() {
-  const [spreads, setSpreads] = useState([]);
-  useEffect(() => {
-    listSpreads().then(setSpreads).catch(() => {});
-  }, []);
+function SpreadsGuide({ spreads }) {
   if (!spreads.length) return null;
   return (
     <section id="kieu-trai" className="section guide">
@@ -123,6 +119,10 @@ function FaqSection() {
 // Trang chủ dạng một trang dài: mở đầu → bộ bài → bốc bài → kiểu trải bài → chân trang
 export default function HomePage() {
   const { hash } = useLocation();
+  const [spreads, setSpreads] = useState([]);
+  useEffect(() => {
+    listSpreads().then(setSpreads).catch(() => {});
+  }, []);
 
   // Vào từ thanh điều hướng (/#boc-bai...) thì cuộn tới đúng phần
   useEffect(() => {
@@ -133,11 +133,11 @@ export default function HomePage() {
 
   return (
     <div className="landing">
-      <Hero />
+      <Hero spreadCount={spreads.length} />
       {/* Không bọc motion: transform ở tổ tiên làm lớp chi tiết position:fixed bị lệch */}
       <BrowseSection />
       <DrawSection />
-      <SpreadsGuide />
+      <SpreadsGuide spreads={spreads} />
       <FaqSection />
       <footer className="site-footer">
         <div>

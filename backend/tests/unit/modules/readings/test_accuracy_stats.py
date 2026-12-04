@@ -1,6 +1,15 @@
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
-from app.modules.readings.domain.accuracy_stats import NO_PERSONA, NO_TOPIC, RatingRow, split_question, summarize
+from app.modules.readings.domain.accuracy_stats import (
+    NO_PERSONA,
+    NO_TOPIC,
+    RATED_LATER,
+    RATED_SOON,
+    RATED_UNKNOWN,
+    RatingRow,
+    split_question,
+    summarize,
+)
 from tests.unit.modules.readings.fakes import make_env
 
 TZ = "Asia/Ho_Chi_Minh"
@@ -69,3 +78,15 @@ def test_stats_compare_prompt_versions():
     s = summarize(rows, NAMES, TODAY, TZ)
     expected = [("v1 (trước khi lưu phiên bản)", 1, 40.0), ("v2", 2, 70.0)]
     assert [(g.name, g.rated, g.average) for g in s.by_version] == expected
+
+
+def test_stats_split_ratings_made_right_away_from_ratings_made_days_later():
+    created = datetime(2026, 1, 10, tzinfo=timezone.utc)
+    rows = [
+        RatingRow(1, "a", 90, created, None, created + timedelta(minutes=5)),
+        RatingRow(1, "b", 40, created, None, created + timedelta(days=4)),
+        RatingRow(1, "c", 60, created, None, created + timedelta(days=5)),
+        RatingRow(1, "d", 70, created),  # chấm trước khi có cột rated_at
+    ]
+    got = {g.name: (g.rated, g.average) for g in summarize(rows, NAMES, TODAY, TZ).by_timing}
+    assert got == {RATED_SOON: (1, 90.0), RATED_LATER: (2, 50.0), RATED_UNKNOWN: (1, 70.0)}

@@ -12,6 +12,9 @@ _PREFIX = re.compile(r"^\s*(?:Tôi là (?P<persona>[^.]{1,60})\.\s*)?(?:Chủ đ
 NO_PERSONA = "Không nói rõ"
 NO_TOPIC = "Chung"
 NO_VERSION = "v1 (trước khi lưu phiên bản)"
+RATED_SOON = "Chấm ngay khi đọc (dưới 1 ngày)"
+RATED_LATER = "Chấm lại sau khi sự việc diễn ra (từ 1 ngày)"
+RATED_UNKNOWN = "Không rõ thời điểm (chấm trước khi lưu giờ chấm)"
 # (nhãn, điểm thấp nhất, điểm cao nhất) của từng nhóm điểm
 BUCKETS = [("0–19%", 0, 19), ("20–39%", 20, 39), ("40–59%", 40, 59), ("60–79%", 60, 79), ("80–100%", 80, 100)]
 
@@ -25,6 +28,7 @@ class RatingRow:
     accuracy: int | None
     created_at: datetime
     prompt_version: str | None = None
+    rated_at: datetime | None = None
 
 
 @dataclass(frozen=True)
@@ -51,12 +55,19 @@ class AccuracyStats:
     by_topic: list[GroupStat] = field(default_factory=list)
     by_persona: list[GroupStat] = field(default_factory=list)
     by_version: list[GroupStat] = field(default_factory=list)  # so độ đúng trước/sau khi sửa prompt
+    by_timing: list[GroupStat] = field(default_factory=list)  # chấm ngay (cảm giác) vs chấm sau (kết quả thật)
     by_day: list[DayStat] = field(default_factory=list)
 
     @property
     def rating_rate(self) -> float:
         """Tỉ lệ lời giải được chấm, 0-100."""
         return round(self.rated * 100 / self.interpreted, 1) if self.interpreted else 0.0
+
+
+def rating_timing(row: RatingRow) -> str:
+    if row.rated_at is None:
+        return RATED_UNKNOWN
+    return RATED_LATER if row.rated_at - row.created_at >= timedelta(days=1) else RATED_SOON
 
 
 def split_question(question: str) -> tuple[str, str]:
@@ -102,5 +113,6 @@ def summarize(
         by_topic=_groups([(topic, r.accuracy) for r, _, topic in split]),
         by_persona=_groups([(persona, r.accuracy) for r, persona, _ in split]),
         by_version=sorted(_groups([(r.prompt_version or NO_VERSION, r.accuracy) for r in rated]), key=lambda g: g.name),
+        by_timing=_groups([(rating_timing(r), r.accuracy) for r in rated]),
         by_day=[DayStat(d, len(by_day.get(d, [])), _avg(by_day.get(d, []))) for d in window],
     )

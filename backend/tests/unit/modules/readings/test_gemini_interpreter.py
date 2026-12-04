@@ -14,11 +14,11 @@ class FakeModels:
     def __init__(self, text=None, error=None):
         self.text, self.error, self.kwargs = text, error, None
 
-    def generate_content(self, **kwargs):
+    def generate_content_stream(self, **kwargs):
         self.kwargs = kwargs
         if self.error:
             raise self.error
-        return SimpleNamespace(text=self.text)
+        yield SimpleNamespace(text=self.text)
 
 
 def make(text="Diễn giải", error=None, timeout=20):
@@ -69,12 +69,13 @@ class PerModel:
     def __init__(self, outcomes):
         self.outcomes, self.calls = outcomes, []
 
-    def generate_content(self, model, **_):
+    def generate_content_stream(self, model, **_):
         self.calls.append(model)
         out = self.outcomes[model]
-        if isinstance(out, Exception):
-            raise out
-        return SimpleNamespace(text=out)
+        for part in out if isinstance(out, list) else [out]:
+            if isinstance(part, Exception):
+                raise part
+            yield SimpleNamespace(text=part)
 
 
 def fallback(outcomes):
@@ -99,6 +100,20 @@ def test_all_models_overloaded_is_a_failure():
     gem, _ = fallback({"chinh": ApiError(503), "du-phong-1": ApiError(503), "du-phong-2": ApiError(429)})
     with pytest.raises(InterpretationFailed):
         gem.interpret("q", "Một lá", CARDS)
+
+
+def test_stream_yields_chunks_and_finalize_cleans():
+    gem, _ = fallback({"chinh": ["**Đoạn một.** ", "Đoạn hai."], "du-phong-1": "x", "du-phong-2": "x"})
+    chunks = list(gem.interpret_stream("q", "Một lá", CARDS))
+    assert chunks == ["**Đoạn một.** ", "Đoạn hai."]
+    assert gem.finalize("".join(chunks)) == "Đoạn một. Đoạn hai."
+
+
+def test_error_after_text_started_does_not_switch_model():
+    gem, models = fallback({"chinh": ["Đã viết ", ApiError(503)], "du-phong-1": "x", "du-phong-2": "x"})
+    with pytest.raises(InterpretationFailed):
+        list(gem.interpret_stream("q", "Một lá", CARDS))
+    assert models.calls == ["chinh"]  # không ghép lời giải của model khác vào phần đã gửi
 
 
 def test_unconfigured_interpreter_fails_cleanly():

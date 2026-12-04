@@ -43,6 +43,10 @@
         "upright": "Tinh thần phơi phới, nhiều năng lượng; thử một thói quen vận động mới.",
         "reversed": "Bất cẩn dễ gây va chạm, chấn thương nhỏ; chú ý an toàn."
       },
+      "study": {
+        "upright": "Hợp để thử một môn, ngành hay khóa học mới dù chưa biết gì; tò mò là lợi thế.",
+        "reversed": "Đăng ký học theo hứng rồi bỏ dở, hoặc vào phòng thi mà chưa ôn đủ."
+      },
       "advice": "Cứ bước đi với trái tim rộng mở, nhưng vẫn nhìn đường dưới chân.",
       "imagery": "Chàng trai mang tay nải đứng mép vực, tay cầm bông hồng trắng, chú chó nhỏ nhảy theo."
     }
@@ -90,6 +94,10 @@
       "health": {
         "upright": "Tâm trí minh mẫn, chủ động chăm sóc bản thân sẽ có kết quả.",
         "reversed": "Căng thẳng do ôm đồm; cần nghỉ ngơi và tập trung lại."
+      },
+      "study": {
+        "upright": "Có đủ tài liệu, công cụ và khả năng; chỉ cần bắt tay vào làm là ra kết quả.",
+        "reversed": "Biết nhiều mẹo nhưng thiếu nền tảng thật, hoặc học tủ, đối phó."
       },
       "advice": "Mọi thứ cần đã ở trong tay bạn; chỉ còn thiếu bước đầu tiên.",
       "imagery": "Pháp sư một tay chỉ trời, một tay chỉ đất; trên bàn có gậy, cốc, kiếm và đồng tiền."
@@ -139,6 +147,10 @@
         "upright": "Cơ thể đang gửi tín hiệu; lắng nghe và nghỉ ngơi đủ.",
         "reversed": "Bỏ qua dấu hiệu nhỏ của cơ thể; nên đi kiểm tra."
       },
+      "study": {
+        "upright": "Hiểu sâu nhờ tự đọc, tự ngẫm; hợp các môn cần trực giác và suy luận.",
+        "reversed": "Bỏ qua chỗ chưa hiểu, cảm thấy mơ hồ mà không chịu hỏi lại."
+      },
       "advice": "Câu trả lời đã có sẵn bên trong; hãy tĩnh lại để nghe thấy nó.",
       "imagery": "Nữ tư tế ngồi giữa hai cột đen trắng, tay ôm cuộn sách, dưới chân là vầng trăng lưỡi liềm."
     }
@@ -186,6 +198,10 @@
       "health": {
         "upright": "Sức khỏe tốt, cơ thể được nuôi dưỡng; ăn uống điều độ.",
         "reversed": "Bỏ bê chăm sóc bản thân; cần ngủ đủ và ăn lành mạnh."
+      },
+      "study": {
+        "upright": "Học trong môi trường thoải mái thì tiếp thu tốt; hợp môn sáng tạo, nghệ thuật.",
+        "reversed": "Quá thoải mái thành lười, hoặc học dàn trải không đào sâu môn nào."
       },
       "advice": "Hãy chăm sóc chính mình như cách bạn chăm sóc người khác.",
       "imagery": "Người phụ nữ ngồi giữa cánh đồng lúa chín, đội vương miện mười hai ngôi sao, tựa gối có biểu tượng Sao Kim."
@@ -235,6 +251,10 @@
         "upright": "Kỷ luật sinh hoạt giúp cơ thể khỏe mạnh.",
         "reversed": "Căng thẳng vì gồng gánh; chú ý huyết áp, đau đầu."
       },
+      "study": {
+        "upright": "Cần lịch học có cấu trúc và kỷ luật; hợp các môn nhiều quy tắc như toán, luật.",
+        "reversed": "Áp lực từ thầy cô hoặc gia đình quá lớn, học vì sợ chứ không vì hiểu."
+      },
       "advice": "Đặt ra trật tự cho cuộc sống, nhưng đừng để nó thành song sắt.",
       "imagery": "Hoàng đế ngồi trên ngai đá khắc đầu cừu, tay cầm quyền trượng ankh, phía sau là núi đá trơ trọi."
     }
@@ -282,6 +302,10 @@
       "health": {
         "upright": "Theo phác đồ, lời khuyên của chuyên gia.",
         "reversed": "Thói quen cũ không còn hợp; điều chỉnh lối sống."
+      },
+      "study": {
+        "upright": "Học bài bản theo giáo trình, thầy hướng dẫn; hợp thi cử, bằng cấp chính quy.",
+        "reversed": "Cách học truyền thống không còn hợp; muốn tự học hoặc đổi phương pháp."
       },
       "advice": "Tìm một người thầy, nhưng giữ cho mình quyền đặt câu hỏi.",
       "imagery": "Giáo hoàng ngồi giữa hai cột, giơ tay ban phước, hai tu sĩ quỳ trước, dưới chân là hai chiếc chìa khóa bắt chéo."
@@ -331,6 +355,10 @@
         "upright": "Cân bằng thân và tâm; tinh thần tốt giúp cơ thể khỏe.",
         "reversed": "Mất cân bằng cảm xúc ảnh hưởng giấc ngủ và ăn uống."
       },
+      "study": {
+        "upright": "Đứng trước lựa chọn ngành, trường hay hướng đi; nên chọn theo điều mình thật sự thích.",
+        "reversed": "Chọn ngành vì người khác, hoặc phân vân mãi giữa hai lựa chọn."
+      },
       "advice": "Lựa chọn nào khiến bạn sống thật với mình nhất?",
       "imagery": "Đôi nam nữ trần trụi đứng dưới thiên thần dang cánh, sau lưng là cây tri thức có rắn quấn."
     }
@@ -378,6 +406,10 @@
       "health": {
         "upright": "Ý chí mạnh giúp hồi phục nhanh.",
         "reversed": "Gắng sức quá mức; chú ý tai nạn khi di chuyển."
+      },
+      "study": {
+        "upright": "Quyết tâm cao, đủ ý chí để vượt kỳ thi khó nếu giữ đúng hướng.",
+        "reversed": "Mất phương hướng, ôm nhiều mục tiêu kéo mình về các phía khác nhau."
       },
       "advice": "Nắm chắc dây cương: cả lý trí lẫn cảm xúc đều phải cùng một hướng.",
       "imagery": "Chiến binh đứng trên cỗ xe đá, hai con nhân sư đen và trắng ngồi phía trước, không có dây cương."
@@ -427,6 +459,10 @@
         "upright": "Sức bền tốt, hồi phục ổn; duy trì vận động đều.",
         "reversed": "Mệt mỏi, căng thẳng; đừng ép bản thân quá sức."
       },
+      "study": {
+        "upright": "Kiên nhẫn với môn khó; từng chút một sẽ thuần được phần mình sợ nhất.",
+        "reversed": "Mất tự tin với môn yếu, dễ nản và tự cho mình là không làm được."
+      },
       "advice": "Sức mạnh thật sự là sự dịu dàng không lùi bước.",
       "imagery": "Người phụ nữ áo trắng nhẹ nhàng khép miệng sư tử, trên đầu có biểu tượng vô cực."
     }
@@ -474,6 +510,10 @@
       "health": {
         "upright": "Nghỉ ngơi, thiền định giúp phục hồi.",
         "reversed": "Cô đơn ảnh hưởng tinh thần; trò chuyện với người tin cậy."
+      },
+      "study": {
+        "upright": "Hợp tự học một mình, đào sâu nghiên cứu, ôn thi ở nơi yên tĩnh.",
+        "reversed": "Tự cô lập quá mức, không hỏi ai nên mắc kẹt ở chỗ chưa hiểu."
       },
       "advice": "Lùi lại một bước để thấy rõ con đường, rồi mang ánh sáng trở về.",
       "imagery": "Ông lão áo choàng xám đứng trên đỉnh núi tuyết, tay cầm đèn lồng có ngôi sao sáu cánh."
@@ -523,6 +563,10 @@
         "upright": "Sức khỏe chuyển biến tốt.",
         "reversed": "Chu kỳ mệt mỏi quay lại; chú ý những vấn đề cũ."
       },
+      "study": {
+        "upright": "Một bước ngoặt trong việc học: cơ hội học bổng, đổi trường, đề thi trúng phần đã ôn.",
+        "reversed": "Kết quả lên xuống thất thường vì học không đều, trông vào may rủi."
+      },
       "advice": "Bánh xe luôn quay; hãy linh hoạt khi ở trên và kiên nhẫn khi ở dưới.",
       "imagery": "Bánh xe lớn khắc chữ cái bí ẩn giữa mây, quanh đó là nhân sư, rắn, thần Anubis và bốn sinh vật có cánh."
     }
@@ -570,6 +614,10 @@
       "health": {
         "upright": "Cân bằng sinh hoạt mang lại sức khỏe.",
         "reversed": "Hậu quả của thói quen xấu; điều chỉnh từ bây giờ."
+      },
+      "study": {
+        "upright": "Kết quả phản ánh đúng công sức; học thật thì điểm thật.",
+        "reversed": "Cảm thấy bị chấm không công bằng, hoặc phải trả giá vì gian lận, đối phó."
       },
       "advice": "Hành động hôm nay là kết quả ngày mai; hãy chọn điều đúng.",
       "imagery": "Nữ thần ngồi giữa hai cột, tay phải cầm kiếm dựng đứng, tay trái cầm cân."
@@ -619,6 +667,10 @@
         "upright": "Nghỉ ngơi để hồi phục; chậm lại một nhịp.",
         "reversed": "Trì trệ, lười vận động; bắt đầu từ việc nhỏ."
       },
+      "study": {
+        "upright": "Tạm dừng để nhìn bài toán từ góc khác; bảo lưu hay học chậm lại không phải là thua.",
+        "reversed": "Trì hoãn kéo dài, chờ hứng mới học nên tiến độ đứng yên."
+      },
       "advice": "Đôi khi phải dừng lại và lộn ngược thế giới để thấy điều mình bỏ lỡ.",
       "imagery": "Người đàn ông treo ngược một chân trên cây hình chữ T, vẻ mặt bình thản, quanh đầu có vầng sáng."
     }
@@ -666,6 +718,10 @@
       "health": {
         "upright": "Từ bỏ thói quen xấu, cơ thể được làm mới.",
         "reversed": "Kháng cự thay đổi lối sống; bắt đầu từ một bước nhỏ."
+      },
+      "study": {
+        "upright": "Khép lại một cấp học hoặc cách học cũ để bắt đầu giai đoạn mới.",
+        "reversed": "Bám vào ngành hay phương pháp không còn hợp vì sợ thay đổi."
       },
       "advice": "Mọi kết thúc đều là hạt giống của một khởi đầu.",
       "imagery": "Kỵ sĩ bộ xương giáp đen cưỡi ngựa trắng, cầm cờ hoa hồng trắng, mặt trời mọc giữa hai tòa tháp."
@@ -715,6 +771,10 @@
         "upright": "Sức khỏe cân bằng; ăn uống, nghỉ ngơi điều độ.",
         "reversed": "Sinh hoạt thất thường; giảm những thứ dư thừa."
       },
+      "study": {
+        "upright": "Cân bằng giữa học và nghỉ; học đều mỗi ngày hiệu quả hơn học dồn.",
+        "reversed": "Học dồn rồi nghỉ dài, nhịp học thất thường, dễ quá tải trước kỳ thi."
+      },
       "advice": "Pha trộn đúng liều lượng: không quá nhiều, không quá ít.",
       "imagery": "Thiên thần một chân dưới nước, một chân trên bờ, rót nước qua lại giữa hai chiếc cốc."
     }
@@ -762,6 +822,10 @@
       "health": {
         "upright": "Thói quen xấu, nghiện ngập ảnh hưởng sức khỏe.",
         "reversed": "Quyết tâm cai bỏ thói quen hại thân."
+      },
+      "study": {
+        "upright": "Bị cuốn vào điện thoại, game, mạng xã hội làm mất thời gian học.",
+        "reversed": "Bắt đầu cai được thói quen gây xao nhãng, lấy lại quyền kiểm soát giờ học."
       },
       "advice": "Sợi xích lỏng hơn bạn nghĩ; bạn có thể tháo nó ra.",
       "imagery": "Ác quỷ sừng dê ngồi trên bệ, dưới chân là đôi nam nữ bị xích cổ bằng sợi xích lỏng."
@@ -811,6 +875,10 @@
         "upright": "Căng thẳng đột ngột; đừng bỏ qua dấu hiệu bất thường.",
         "reversed": "Hồi phục sau cú sốc; cho mình thời gian."
       },
+      "study": {
+        "upright": "Một cú sốc như trượt môn, đổi đề, đổi lịch buộc phải xây lại cách học từ đầu.",
+        "reversed": "Biết cách học hiện tại có vấn đề nhưng né không chịu sửa."
+      },
       "advice": "Khi điều giả tạo sụp đổ, nền móng thật mới hiện ra.",
       "imagery": "Tòa tháp trên đỉnh núi bị sét đánh, vương miện rơi, hai người lao xuống từ cửa sổ."
     }
@@ -858,6 +926,10 @@
       "health": {
         "upright": "Hồi phục tốt, tinh thần được chữa lành.",
         "reversed": "Mệt mỏi tinh thần; tìm sự hỗ trợ."
+      },
+      "study": {
+        "upright": "Lấy lại hy vọng và cảm hứng học sau thất bại; mục tiêu xa vẫn trong tầm với.",
+        "reversed": "Mất niềm tin vào khả năng của mình, nghi ngờ con đường đã chọn."
       },
       "advice": "Sau cơn bão, ngôi sao vẫn sáng; hãy tin vào điều tốt đẹp.",
       "imagery": "Người phụ nữ quỳ bên hồ, đổ nước từ hai bình xuống đất và nước, trên trời có tám ngôi sao."
@@ -907,6 +979,10 @@
         "upright": "Lo âu, mất ngủ; chăm sóc sức khỏe tinh thần.",
         "reversed": "Nỗi lo dịu dần, giấc ngủ cải thiện."
       },
+      "study": {
+        "upright": "Còn nhiều điều mơ hồ: đề cương chưa rõ, tin đồn về đề thi; cần kiểm chứng.",
+        "reversed": "Mơ hồ dần tan, hiểu ra chỗ mình đã học sai hoặc lo thừa."
+      },
       "advice": "Không phải điều gì trong bóng tối cũng đáng sợ; bước chậm và tin trực giác.",
       "imagery": "Trăng tròn giữa hai tòa tháp, chó và sói tru lên, con tôm bò lên từ hồ nước."
     }
@@ -954,6 +1030,10 @@
       "health": {
         "upright": "Tràn đầy sức sống, hồi phục tốt.",
         "reversed": "Hơi mệt, cần ra ngoài nắng và vận động."
+      },
+      "study": {
+        "upright": "Học vào, hiểu nhanh, kết quả sáng sủa; hợp để thi, thuyết trình, nhận kết quả.",
+        "reversed": "Kết quả tốt nhưng chậm hơn mong đợi, hoặc chủ quan vì thấy mình giỏi."
       },
       "advice": "Hãy để mình được vui trọn vẹn; bạn xứng đáng với điều đó.",
       "imagery": "Em bé cưỡi ngựa trắng dưới mặt trời rực rỡ, phía sau là bức tường với hàng hoa hướng dương."
@@ -1003,6 +1083,10 @@
         "upright": "Hồi phục, như được làm mới.",
         "reversed": "Bỏ qua lời khuyên sức khỏe; hãy lắng nghe."
       },
+      "study": {
+        "upright": "Thời điểm nhìn lại cả quá trình học, nhận kết quả hoặc quyết định thi lại.",
+        "reversed": "Tự trách quá mức sau kết quả kém, không rút ra được bài học."
+      },
       "advice": "Đã đến lúc trả lời tiếng gọi bên trong bạn.",
       "imagery": "Thiên thần thổi kèn trên mây, người dưới đất đứng dậy từ những chiếc quan tài, giơ tay đón."
     }
@@ -1051,6 +1135,10 @@
         "upright": "Sức khỏe cân bằng, viên mãn.",
         "reversed": "Chưa hồi phục hẳn; kiên trì điều trị."
       },
+      "study": {
+        "upright": "Hoàn thành một chặng: tốt nghiệp, xong khóa học, đạt chứng chỉ.",
+        "reversed": "Gần xong mà còn sót một môn, một thủ tục hay một bài luận chưa nộp."
+      },
       "advice": "Ăn mừng điều bạn đã hoàn thành, rồi chuẩn bị cho vòng tiếp theo.",
       "imagery": "Vũ công giữa vòng nguyệt quế, tay cầm hai cây gậy, bốn góc là bốn sinh vật có cánh."
     }
@@ -1084,20 +1172,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Tia lửa mới, sức hút mạnh; một mối quan hệ nồng nhiệt bắt đầu.",
-        "reversed": "Nhiệt tình nhanh tắt; đừng vội hứa hẹn."
+        "upright": "Một sức hút bùng lên rõ rệt; hợp để chủ động hẹn gặp hoặc nói ra cảm xúc.",
+        "reversed": "Có lửa nhưng chưa ai dám nhóm: tín hiệu nóng lạnh, hẹn rồi lại lùi."
       },
       "career": {
-        "upright": "Ý tưởng hoặc dự án mới đầy tiềm năng; bắt tay ngay.",
-        "reversed": "Kế hoạch bị trì hoãn, thiếu động lực."
+        "upright": "Một ý tưởng hay dự án đủ hấp dẫn để bắt tay làm thử ngay, không cần chờ hoàn hảo.",
+        "reversed": "Ý tưởng hay nhưng chưa có bước đầu tiên cụ thể nên cứ bị gác lại."
       },
       "finance": {
-        "upright": "Cơ hội kiếm tiền mới từ đam mê.",
-        "reversed": "Nguồn thu mới chưa ổn định; đừng vội đầu tư."
+        "upright": "Có thể mở ra nguồn thu mới từ một kỹ năng hay sở thích sẵn có.",
+        "reversed": "Khoản thu mới còn chập chờn; chưa nên chi trước dựa trên tiền chưa về."
       },
       "health": {
-        "upright": "Năng lượng dồi dào, khỏe khoắn.",
-        "reversed": "Uể oải, thiếu năng lượng; ngủ đủ hơn."
+        "upright": "Năng lượng thể chất dâng cao, hợp để bắt đầu một môn vận động mới.",
+        "reversed": "Hứng khởi lúc đầu rồi bỏ dở; cơ thể cần nhịp đều hơn là bùng lên một lần."
+      },
+      "study": {
+        "upright": "Hứng thú mới với một môn hay kỹ năng; tranh thủ lúc đang hăng để bắt đầu.",
+        "reversed": "Muốn học nhưng chưa biết bắt đầu từ đâu nên cứ để đó."
       },
       "advice": "Nắm lấy tia lửa khi nó còn nóng.",
       "imagery": "Bàn tay hiện ra từ mây nắm cây gậy đâm chồi, phía xa là lâu đài."
@@ -1132,20 +1224,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Cân nhắc tương lai chung; có thể là yêu xa hoặc tính chuyện lâu dài.",
-        "reversed": "Ngại bước ra khỏi vùng an toàn trong tình cảm."
+        "upright": "Đứng giữa giữ nguyên hiện tại hay tính chuyện xa hơn: yêu xa, ra mắt, sống chung.",
+        "reversed": "Ngại rời vùng quen thuộc nên mối quan hệ dậm chân, chưa ai nói về tương lai."
       },
       "career": {
-        "upright": "Lập kế hoạch dài hạn, cân nhắc mở rộng.",
-        "reversed": "Do dự, bỏ lỡ cơ hội vì sợ thay đổi."
+        "upright": "Đã có chỗ đứng, giờ là lúc vạch hướng mở rộng: thị trường mới, vị trí mới, nơi làm mới.",
+        "reversed": "Kế hoạch nằm trên giấy quá lâu; sợ mất cái đang có nên bỏ lỡ cái lớn hơn."
       },
       "finance": {
-        "upright": "Lên kế hoạch đầu tư có tầm nhìn.",
-        "reversed": "Kế hoạch tài chính mơ hồ; cần cụ thể hơn."
+        "upright": "Hợp để lập kế hoạch tiền bạc dài hạn, so hai phương án trước khi xuống tiền.",
+        "reversed": "Phân vân kéo dài khiến tiền nằm im, hoặc đến phút chót lại quyết vội."
       },
       "health": {
-        "upright": "Ổn định; nên lên kế hoạch luyện tập.",
-        "reversed": "Bồn chồn, khó tập trung."
+        "upright": "Hợp để đặt mục tiêu sức khỏe cho cả mùa thay vì tính từng ngày.",
+        "reversed": "Biết cần đổi thói quen nhưng cứ hẹn sang tuần sau."
+      },
+      "study": {
+        "upright": "Lên kế hoạch học dài hạn: chọn chuyên ngành, du học, khóa học nâng cao.",
+        "reversed": "Kế hoạch học chỉ nằm trên giấy, sợ ra khỏi vùng quen thuộc."
       },
       "advice": "Thế giới rộng lớn; hãy quyết định bạn muốn đi đâu.",
       "imagery": "Người đàn ông đứng trên tường thành, tay cầm quả địa cầu, nhìn ra biển."
@@ -1180,20 +1276,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Mối quan hệ phát triển; có thể có chuyến đi cùng nhau.",
-        "reversed": "Kỳ vọng chưa thành; kiên nhẫn hơn."
+        "upright": "Tình cảm bắt đầu nhìn xa: chờ một người ở xa, hoặc cùng vẽ kế hoạch chung.",
+        "reversed": "Kỳ vọng đặt vào người kia chưa được đáp lại; chờ mà chưa thấy tín hiệu rõ."
       },
       "career": {
-        "upright": "Dự án tiến triển, cơ hội từ xa hoặc nước ngoài.",
-        "reversed": "Kế hoạch chậm hơn dự kiến."
+        "upright": "Những gì đã gieo bắt đầu có phản hồi: khách mới, đối tác ở xa, cơ hội mở rộng.",
+        "reversed": "Kết quả về chậm hơn dự tính; nên rà lại khâu liên lạc, giao hàng, phối hợp."
       },
       "finance": {
-        "upright": "Đầu tư bắt đầu sinh lời.",
-        "reversed": "Lợi nhuận chậm, chi phí phát sinh."
+        "upright": "Công sức hoặc khoản đầu tư trước đây bắt đầu sinh lời.",
+        "reversed": "Tiền về trễ hoặc ít hơn mong đợi; đừng tiêu trước khoản chưa nhận."
       },
       "health": {
-        "upright": "Hồi phục đều đặn.",
-        "reversed": "Tiến triển chậm; kiên trì."
+        "upright": "Hồi phục tiến triển ổn; một chuyến đi, đổi không khí sẽ có ích.",
+        "reversed": "Tiến bộ chậm khiến dễ nản; cần kiên nhẫn với lộ trình đã chọn."
+      },
+      "study": {
+        "upright": "Công sức ôn luyện bắt đầu có kết quả; hợp nộp hồ sơ, học bổng, trường xa.",
+        "reversed": "Kết quả hoặc thư phản hồi về chậm, cần kiên nhẫn chờ."
       },
       "advice": "Những con thuyền bạn gửi đi đang trở về.",
       "imagery": "Người đàn ông đứng trên đồi nhìn những con thuyền ra khơi, ba cây gậy cắm bên cạnh."
@@ -1228,20 +1328,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Hạnh phúc, có thể là đính hôn, cưới hỏi hoặc ra mắt gia đình.",
-        "reversed": "Bất đồng gia đình ảnh hưởng tình cảm."
+        "upright": "Một cột mốc đáng ăn mừng: ra mắt gia đình, dọn về chung, đính hôn.",
+        "reversed": "Trục trặc khi hòa hợp hai gia đình, hoặc kế hoạch chung bị hoãn lại."
       },
       "career": {
-        "upright": "Đạt cột mốc, được ăn mừng cùng đồng nghiệp.",
-        "reversed": "Môi trường làm việc kém gắn kết."
+        "upright": "Xong một giai đoạn, cả nhóm vui vẻ, môi trường làm việc ổn định.",
+        "reversed": "Thành quả có nhưng không khí nhóm thiếu gắn kết, chẳng ai thấy vui."
       },
       "finance": {
-        "upright": "Tài chính ổn định, đủ để tận hưởng.",
-        "reversed": "Chi phí sự kiện vượt dự tính."
+        "upright": "Đủ đầy để chi cho một dịp vui hoặc sửa sang nhà cửa.",
+        "reversed": "Chi phí cho tiệc tùng, nhà cửa dễ vượt dự tính."
       },
       "health": {
-        "upright": "Tinh thần vui vẻ, sức khỏe tốt.",
-        "reversed": "Căng thẳng do việc nhà."
+        "upright": "Tinh thần thoải mái nhờ được ở gần người thân, nề nếp ổn định.",
+        "reversed": "Lịch sinh hoạt xáo trộn vì chuyển chỗ ở hoặc sự kiện dồn dập."
+      },
+      "study": {
+        "upright": "Đạt một cột mốc đáng ăn mừng: qua kỳ thi, lên lớp, xong đồ án.",
+        "reversed": "Không khí lớp hoặc nhóm thiếu gắn kết, học chung không vui."
       },
       "advice": "Dành thời gian ăn mừng cùng người thân.",
       "imagery": "Bốn cây gậy kết hoa ở phía trước, hai người giơ bó hoa chào đón, lâu đài phía sau."
@@ -1276,20 +1380,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Cãi vã nhỏ hoặc có người cạnh tranh.",
-        "reversed": "Cố tránh cãi nhau nên mâu thuẫn dồn nén."
+        "upright": "Hay va chạm vì chuyện nhỏ; tranh xem ai đúng hơn là lắng nghe nhau.",
+        "reversed": "Cả hai né xung đột nên bức xúc dồn lại, hoặc trận cãi vừa lắng xuống."
       },
       "career": {
-        "upright": "Cạnh tranh gay gắt; chứng minh năng lực.",
-        "reversed": "Xung đột được giải quyết hoặc né tránh."
+        "upright": "Cạnh tranh nội bộ, nhiều ý kiến trái chiều, ai cũng muốn giành tiếng nói.",
+        "reversed": "Mâu thuẫn được dàn xếp, hoặc chuyển sang ngấm ngầm không nói ra."
       },
       "finance": {
-        "upright": "Cạnh tranh về tiền bạc; thận trọng.",
-        "reversed": "Tranh chấp lắng xuống."
+        "upright": "Phải giành khách, giành giá với đối thủ; lợi nhuận dễ bị bào mòn.",
+        "reversed": "Tranh chấp tiền bạc có thể hòa giải nếu chịu ngồi lại nói thẳng."
       },
       "health": {
-        "upright": "Căng thẳng; vận động để xả năng lượng.",
-        "reversed": "Mệt mỏi vì áp lực kéo dài."
+        "upright": "Căng thẳng từ va chạm hằng ngày dễ dồn vào người; vận động mạnh giúp xả bớt.",
+        "reversed": "Cố chịu đựng mệt mỏi thay vì cho mình nghỉ."
+      },
+      "study": {
+        "upright": "Lớp học cạnh tranh, nhóm nhiều ý kiến trái chiều khi làm bài chung.",
+        "reversed": "Né tranh luận trong nhóm nên phần việc chung bị bỏ ngỏ."
       },
       "advice": "Không phải cuộc tranh luận nào cũng cần thắng.",
       "imagery": "Năm thanh niên vung gậy như đang hỗn chiến, không ai thật sự đánh ai."
@@ -1324,20 +1432,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Được ngưỡng mộ, tự tin trong tình cảm.",
-        "reversed": "Cảm thấy không được trân trọng."
+        "upright": "Tự hào về mối quan hệ; người kia muốn giới thiệu bạn với mọi người.",
+        "reversed": "Lo người ngoài nhìn vào thế nào hơn là cảm xúc thật giữa hai người."
       },
       "career": {
-        "upright": "Thành công, được thăng chức hoặc khen ngợi.",
-        "reversed": "Công sức bị lãng quên hoặc tự mãn."
+        "upright": "Thành tích được ghi nhận: thăng chức, khen thưởng, thắng thầu.",
+        "reversed": "Công sức bị người khác nhận phần, hoặc chưa được ghi nhận đúng mức."
       },
       "finance": {
-        "upright": "Thu nhập tăng nhờ thành tích.",
-        "reversed": "Kỳ vọng thưởng nhưng không như ý."
+        "upright": "Thưởng hoặc khoản thu nhờ thành tích; uy tín kéo thêm cơ hội.",
+        "reversed": "Chi tiêu để giữ hình ảnh, vượt quá khả năng thật."
       },
       "health": {
-        "upright": "Hồi phục tốt, tinh thần cao.",
-        "reversed": "Suy sụp tinh thần nhẹ."
+        "upright": "Vượt qua một giai đoạn mệt, cơ thể hồi lại rõ rệt.",
+        "reversed": "Vừa khỏe lại đã quá tự tin nên dễ làm quá sức."
+      },
+      "study": {
+        "upright": "Thành tích được ghi nhận: điểm cao, giải thưởng, được thầy cô khen.",
+        "reversed": "Học để được khen hơn là để hiểu, hoặc công sức chưa được ghi nhận."
       },
       "advice": "Hãy tự hào, nhưng đừng quên những người cùng đi.",
       "imagery": "Người cưỡi ngựa trắng đội vòng nguyệt quế, đám đông cầm gậy reo hò."
@@ -1372,20 +1484,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Bảo vệ mối quan hệ trước sự phản đối.",
-        "reversed": "Mệt mỏi vì phải chứng minh mãi."
+        "upright": "Phải đứng ra bảo vệ mối quan hệ trước sự can thiệp hoặc người thứ ba.",
+        "reversed": "Mệt vì phải giải thích và phòng thủ mãi; dễ buông vì đuối sức."
       },
       "career": {
-        "upright": "Giữ vững vị trí trước cạnh tranh.",
-        "reversed": "Bị áp đảo; cân nhắc lùi một bước."
+        "upright": "Giữ vị trí trước nhiều người cạnh tranh; lợi thế nằm ở chỗ bạn đứng cao hơn.",
+        "reversed": "Áp lực từ nhiều phía, dễ nhượng bộ cả những điểm không nên nhường."
       },
       "finance": {
-        "upright": "Bảo vệ tài sản, giữ nguyên tắc.",
-        "reversed": "Áp lực tài chính quá sức."
+        "upright": "Giữ giá, giữ khách trước đối thủ thay vì giảm giá chạy theo.",
+        "reversed": "Bị ép giá hoặc phải chống đỡ nhiều khoản chi cùng lúc."
       },
       "health": {
-        "upright": "Sức bền tốt.",
-        "reversed": "Kiệt sức; cần nghỉ."
+        "upright": "Sức bền tốt, đủ để gồng qua giai đoạn căng.",
+        "reversed": "Gồng quá lâu, cơ thể bắt đầu đòi nghỉ."
+      },
+      "study": {
+        "upright": "Phải bảo vệ quan điểm, bài luận hay đồ án trước nhiều câu hỏi vặn.",
+        "reversed": "Áp lực từ nhiều phía khiến dễ buông, không còn sức bảo vệ ý mình."
       },
       "advice": "Đứng vững với điều bạn tin.",
       "imagery": "Người đứng trên đỉnh đồi cầm gậy chống lại sáu cây gậy từ dưới đâm lên."
@@ -1420,20 +1536,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Tình cảm tiến nhanh, tin nhắn bất ngờ.",
-        "reversed": "Hiểu lầm do giao tiếp vội."
+        "upright": "Tin nhắn, cuộc gọi tới dồn dập; mọi thứ tiến triển rất nhanh.",
+        "reversed": "Hiểu lầm vì tin nhắn trễ hoặc trả lời vội; chuyện chững lại đột ngột."
       },
       "career": {
-        "upright": "Mọi việc tiến nhanh; tin tốt đến.",
-        "reversed": "Trì hoãn hoặc vội vàng mà sai."
+        "upright": "Công việc chạy nhanh, tin tốt tới liên tục, quyết định được chốt gọn.",
+        "reversed": "Tiến độ bị kẹt; giấy tờ hoặc phản hồi về chậm."
       },
       "finance": {
-        "upright": "Dòng tiền chuyển động nhanh.",
-        "reversed": "Thanh toán chậm."
+        "upright": "Tiền vào ra nhanh; cơ hội cần quyết trong thời gian ngắn.",
+        "reversed": "Giao dịch bị trì hoãn; đừng vội chuyển tiền khi chưa rõ ràng."
       },
       "health": {
-        "upright": "Hồi phục nhanh.",
-        "reversed": "Bồn chồn, thiếu nghỉ ngơi."
+        "upright": "Hồi phục nhanh, đi lại nhiều mà vẫn có sức.",
+        "reversed": "Vội vàng dễ gây chấn thương nhỏ; chậm lại một nhịp."
+      },
+      "study": {
+        "upright": "Tiến độ học nhanh, thông tin về dồn dập; hợp thi cấp tốc, học ngắn hạn.",
+        "reversed": "Lịch thi, kết quả hoặc giấy tờ bị trễ; học vội dễ sót kiến thức."
       },
       "advice": "Khi mọi thứ chuyển động, hãy theo kịp nhưng đừng vấp.",
       "imagery": "Tám cây gậy bay chéo qua bầu trời trong xanh trên cánh đồng."
@@ -1468,20 +1588,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Từng tổn thương nên dè dặt; hãy cho mình cơ hội.",
-        "reversed": "Phòng thủ quá mức khiến người khác khó lại gần."
+        "upright": "Từng tổn thương nên còn dè chừng, nhưng vẫn đủ sức giữ mối quan hệ.",
+        "reversed": "Phòng thủ quá mức khiến người kia khó lại gần."
       },
       "career": {
-        "upright": "Gần về đích; cố thêm chút nữa.",
-        "reversed": "Kiệt sức, cần hỗ trợ."
+        "upright": "Đã gần tới đích; mệt nhưng chỉ cần trụ thêm một chặng nữa.",
+        "reversed": "Đuối sức, dễ bỏ cuộc ngay trước khi xong việc."
       },
       "finance": {
-        "upright": "Cẩn trọng giữ tài chính.",
-        "reversed": "Mệt mỏi vì nợ nần."
+        "upright": "Giữ quỹ dự phòng và cẩn trọng là đúng lúc này.",
+        "reversed": "Lo xa quá mức, hoặc đã cạn sức chống đỡ các khoản chi."
       },
       "health": {
-        "upright": "Sức bền đáng nể nhưng cần nghỉ.",
-        "reversed": "Kiệt quệ; đừng gồng."
+        "upright": "Sức bền vẫn còn, nhưng cần chăm lại những chỗ đau cũ.",
+        "reversed": "Gắng gượng quá lâu; cần nghỉ ngơi thật sự."
+      },
+      "study": {
+        "upright": "Đã ôn gần xong, mệt nhưng chỉ cần trụ thêm vài ngày trước kỳ thi.",
+        "reversed": "Kiệt sức vì ôn thi kéo dài, dễ bỏ ngang ngay trước đích."
       },
       "advice": "Bạn đã đi rất xa; một bước nữa thôi.",
       "imagery": "Người đàn ông băng đầu tựa vào cây gậy, phía sau là tám cây gậy như hàng rào."
@@ -1516,20 +1640,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Gánh vác một mình trong mối quan hệ; cần chia sẻ.",
-        "reversed": "Học cách buông bớt trách nhiệm."
+        "upright": "Một người gánh phần lớn trách nhiệm; tình cảm dần thành nghĩa vụ.",
+        "reversed": "Bắt đầu đặt bớt gánh xuống, chia lại việc cho công bằng hơn."
       },
       "career": {
-        "upright": "Ôm quá nhiều việc.",
-        "reversed": "Ủy thác bớt hoặc sắp kiệt sức."
+        "upright": "Quá tải việc; ôm hết vì không muốn hoặc không dám giao cho ai.",
+        "reversed": "Ủy quyền, buông bớt việc, nếu không sẽ không trụ nổi."
       },
       "finance": {
-        "upright": "Gánh nặng tài chính.",
-        "reversed": "Dần nhẹ gánh nợ."
+        "upright": "Nhiều khoản phải gánh cùng lúc: nợ, chi phí gia đình, trả góp.",
+        "reversed": "Cắt bớt cam kết tài chính để có chỗ thở."
       },
       "health": {
-        "upright": "Căng thẳng, đau lưng vai.",
-        "reversed": "Nghỉ ngơi, giảm tải."
+        "upright": "Mỏi vai gáy, lưng vì ôm việc; cần chia bớt tải.",
+        "reversed": "Cơ thể lên tiếng vì quá tải kéo dài."
+      },
+      "study": {
+        "upright": "Ôm quá nhiều môn, bài tập, deadline cùng lúc.",
+        "reversed": "Bắt đầu bỏ bớt môn phụ, chia việc nhóm lại để học kịp."
       },
       "advice": "Bạn không cần ôm hết mọi thứ.",
       "imagery": "Người đàn ông còng lưng ôm mười cây gậy, che cả tầm nhìn, bước về phía ngôi làng."
@@ -1564,20 +1692,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Tình cảm vui tươi, tin nhắn đầy hứng khởi.",
-        "reversed": "Hứng thú nhanh, chóng chán."
+        "upright": "Một người trẻ trung, hào hứng; mối quan hệ mới nhiều cảm hứng và tin vui.",
+        "reversed": "Nhiệt tình nhanh tắt, hứa nhiều làm ít."
       },
       "career": {
-        "upright": "Ý tưởng mới, cơ hội học hỏi.",
-        "reversed": "Nhiều ý tưởng nhưng không làm."
+        "upright": "Tin về cơ hội học, thử việc, dự án mới; rất muốn khám phá.",
+        "reversed": "Nhiều ý tưởng nhưng thiếu kiên trì đi tới cùng."
       },
       "finance": {
-        "upright": "Cơ hội tài chính nhỏ.",
-        "reversed": "Chi tiêu bốc đồng."
+        "upright": "Một ý tưởng kiếm thêm đáng thử ở quy mô nhỏ.",
+        "reversed": "Mua sắm theo hứng, vì thích chứ không vì cần."
       },
       "health": {
-        "upright": "Năng lượng trẻ trung.",
-        "reversed": "Thiếu kiên trì luyện tập."
+        "upright": "Hứng thú với một môn thể thao hay hoạt động mới.",
+        "reversed": "Bắt đầu nhiều thứ nhưng không duy trì được."
+      },
+      "study": {
+        "upright": "Háo hức khám phá môn mới, câu lạc bộ, kỹ năng ngoài giờ.",
+        "reversed": "Bắt đầu nhiều môn nhưng không theo đến cùng môn nào."
       },
       "advice": "Tò mò là khởi đầu tốt; giờ hãy theo đuổi.",
       "imagery": "Chàng trai trẻ đứng trên sa mạc ngắm cây gậy đâm chồi, áo có hoa văn kỳ nhông."
@@ -1612,20 +1744,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Người nồng nhiệt, cuốn hút nhưng có thể thiếu bền.",
-        "reversed": "Bốc đồng, dễ đến dễ đi."
+        "upright": "Đam mê, chủ động, tiến nhanh; một người cuốn hút và bốc đồng.",
+        "reversed": "Nóng vội, hứa hẹn rồi biến mất; đến nhanh đi cũng nhanh."
       },
       "career": {
-        "upright": "Hành động mạnh mẽ, chuyển việc hoặc đi xa.",
-        "reversed": "Vội vàng bỏ dở giữa chừng."
+        "upright": "Lao vào việc với tốc độ cao; hợp để mở rộng, đi công tác, chạy dự án gấp.",
+        "reversed": "Hấp tấp bỏ qua chi tiết, dễ va chạm vì nóng tính."
       },
       "finance": {
-        "upright": "Chi tiêu mạo hiểm.",
-        "reversed": "Mất tiền vì liều."
+        "upright": "Dám chơi lớn, hợp với cơ hội cần quyết nhanh.",
+        "reversed": "Liều lĩnh, chi tiêu bốc đồng, đầu tư theo phong trào."
       },
       "health": {
-        "upright": "Năng động, thích vận động.",
-        "reversed": "Chấn thương do vội."
+        "upright": "Nhiều năng lượng, hợp vận động cường độ cao.",
+        "reversed": "Dễ chấn thương vì quá sức hoặc ẩu."
+      },
+      "study": {
+        "upright": "Học nhanh, bứt tốc; hợp với kỳ thi cần nước rút.",
+        "reversed": "Hấp tấp làm bài, đọc đề không kỹ nên mất điểm oan."
       },
       "advice": "Lao về phía trước, nhưng biết nơi mình muốn đến.",
       "imagery": "Hiệp sĩ trên chiến mã đang chồm lên, tay cầm gậy, áo hoa văn kỳ nhông."
@@ -1660,20 +1796,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Tự tin, cuốn hút; tình cảm nồng ấm.",
-        "reversed": "Ghen tuông, muốn kiểm soát."
+        "upright": "Tự tin, ấm áp, có sức hút; dễ được chú ý và theo đuổi.",
+        "reversed": "Ghen tuông, hoặc cần được chú ý nhiều hơn người kia cho được."
       },
       "career": {
-        "upright": "Lãnh đạo bằng nhiệt huyết, được tín nhiệm.",
-        "reversed": "Quá tải, nóng tính."
+        "upright": "Dẫn dắt bằng sức hút và nhiệt huyết; được nhiều người tin theo.",
+        "reversed": "Ôm quá nhiều việc, dễ cáu khi mọi thứ không theo ý."
       },
       "finance": {
-        "upright": "Quản lý tiền tự tin.",
-        "reversed": "Tiêu để thể hiện."
+        "upright": "Kiếm tiền tốt nhờ năng lực và hình ảnh cá nhân.",
+        "reversed": "Chi tiêu để thể hiện bản thân."
       },
       "health": {
-        "upright": "Sức sống mạnh mẽ.",
-        "reversed": "Kiệt sức vì làm quá nhiều."
+        "upright": "Sức sống dồi dào, tinh thần lạc quan.",
+        "reversed": "Kiệt sức vì lúc nào cũng phải tỏ ra mạnh mẽ."
+      },
+      "study": {
+        "upright": "Tự tin phát biểu, thuyết trình, dẫn dắt nhóm học.",
+        "reversed": "Ôm hết việc nhóm vì muốn mọi thứ theo ý mình."
       },
       "advice": "Hãy tỏa sáng mà không cần ai cho phép.",
       "imagery": "Nữ hoàng ngồi trên ngai có sư tử, tay cầm hoa hướng dương, dưới chân có mèo đen."
@@ -1708,20 +1848,24 @@
       "element": "Lửa",
       "astrology": null,
       "love": {
-        "upright": "Người bạn đời mạnh mẽ, có tầm nhìn.",
-        "reversed": "Áp đặt, nóng nảy."
+        "upright": "Người có tầm nhìn, biết dẫn dắt và giữ cam kết với mục tiêu chung.",
+        "reversed": "Áp đặt, muốn người kia làm theo ý mình."
       },
       "career": {
-        "upright": "Lãnh đạo, khởi nghiệp thành công.",
-        "reversed": "Độc đoán, kỳ vọng phi thực tế."
+        "upright": "Tầm nhìn lớn, dám quyết; hợp khởi nghiệp hoặc dẫn dắt dự án.",
+        "reversed": "Độc đoán, kỳ vọng quá cao khiến người dưới quyền ngộp thở."
       },
       "finance": {
-        "upright": "Đầu tư có tầm nhìn.",
-        "reversed": "Mạo hiểm quá đà."
+        "upright": "Quyết định đầu tư táo bạo nhưng có tính toán.",
+        "reversed": "Tự tin thái quá vào phán đoán của mình nên dồn tiền vào một ván lớn."
       },
       "health": {
-        "upright": "Năng lượng tốt.",
-        "reversed": "Căng thẳng vì tham vọng."
+        "upright": "Ý chí mạnh, năng lượng ổn định.",
+        "reversed": "Căng thẳng vì áp lực phải dẫn dắt."
+      },
+      "study": {
+        "upright": "Có tầm nhìn rõ về con đường học và nghề; dám đặt mục tiêu lớn.",
+        "reversed": "Đặt mục tiêu quá cao, tự tạo áp lực cho bản thân và nhóm."
       },
       "advice": "Dẫn đường bằng tầm nhìn, không bằng áp lực.",
       "imagery": "Nhà vua ngồi trên ngai khắc sư tử và kỳ nhông, tay cầm gậy đâm chồi."
@@ -1756,20 +1900,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Tình yêu mới chớm hoặc cảm xúc dâng tràn.",
-        "reversed": "Cảm xúc bị kìm nén."
+        "upright": "Cảm xúc mới tràn đầy: một mối tình chớm nở, hoặc tình cũ được làm mới.",
+        "reversed": "Muốn yêu nhưng chưa dám mở lòng; cảm xúc bị nén lại."
       },
       "career": {
-        "upright": "Công việc mang lại niềm vui, sáng tạo.",
-        "reversed": "Mất hứng thú với công việc."
+        "upright": "Công việc mang lại niềm vui thật; hợp nghề chăm sóc, sáng tạo.",
+        "reversed": "Làm mà không thấy ý nghĩa, cảm hứng cạn dần."
       },
       "finance": {
-        "upright": "Tài chính êm đềm, có quà.",
-        "reversed": "Chi tiêu vì cảm xúc."
+        "upright": "Một món quà hoặc khoản hỗ trợ đến từ thiện chí của người khác.",
+        "reversed": "Tiêu tiền để lấp khoảng trống cảm xúc."
       },
       "health": {
-        "upright": "Chữa lành cảm xúc.",
-        "reversed": "Mệt mỏi tinh thần."
+        "upright": "Tinh thần được chữa lành, thấy nhẹ nhõm.",
+        "reversed": "Cảm xúc dồn nén làm ảnh hưởng giấc ngủ và ăn uống."
+      },
+      "study": {
+        "upright": "Thật sự yêu thích môn học; học vì hứng thú nên nhớ lâu.",
+        "reversed": "Mất hứng thú với môn đang học, học mà không thấy ý nghĩa."
       },
       "advice": "Mở lòng để đón nhận yêu thương.",
       "imagery": "Bàn tay hiện ra từ mây nâng chiếc cốc tràn nước, chim bồ câu ngậm bánh thánh."
@@ -1804,20 +1952,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Kết nối đôi lứa, tình cảm hai chiều.",
-        "reversed": "Bất hòa, mất kết nối."
+        "upright": "Hai người đồng điệu, hút nhau và tôn trọng nhau ngang hàng.",
+        "reversed": "Mất cân bằng: một bên cho nhiều hơn, hoặc hiểu lầm làm xa cách."
       },
       "career": {
-        "upright": "Hợp tác thuận lợi.",
-        "reversed": "Đối tác bất đồng."
+        "upright": "Một mối hợp tác ăn ý, đối tác hiểu ý nhau.",
+        "reversed": "Hợp tác lệch: quyền lợi hoặc kỳ vọng không ngang nhau."
       },
       "finance": {
-        "upright": "Hợp tác tài chính tốt.",
-        "reversed": "Tranh chấp tiền với đối tác."
+        "upright": "Thỏa thuận có lợi cho cả hai; hùn vốn với người đáng tin.",
+        "reversed": "Bất đồng chuyện tiền với đối tác hoặc người yêu."
       },
       "health": {
-        "upright": "Cân bằng cảm xúc.",
-        "reversed": "Căng thẳng vì quan hệ."
+        "upright": "Cảm xúc cân bằng nhờ có người đồng hành.",
+        "reversed": "Căng thẳng trong một mối quan hệ làm tinh thần sa sút."
+      },
+      "study": {
+        "upright": "Có bạn học ăn ý hoặc người hướng dẫn hợp; học cặp đôi rất hiệu quả.",
+        "reversed": "Bạn học hoặc nhóm làm bài không cùng nhịp, đóng góp không đều."
       },
       "advice": "Tôn trọng là nền tảng của mọi sự gắn bó.",
       "imagery": "Đôi nam nữ trao cốc cho nhau, trên đầu là biểu tượng gậy Hermes có đầu sư tử cánh."
@@ -1852,20 +2004,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Vui vẻ, được bạn bè ủng hộ.",
-        "reversed": "Người thứ ba hoặc tin đồn."
+        "upright": "Vui vẻ, được bạn bè ủng hộ; tình cảm nhẹ nhàng, nhiều tiếng cười.",
+        "reversed": "Bạn bè xen vào, người thứ ba, hoặc vui chơi lấn át sự nghiêm túc."
       },
       "career": {
-        "upright": "Làm việc nhóm hiệu quả.",
-        "reversed": "Nội bộ lục đục."
+        "upright": "Làm việc nhóm ăn ý, có dịp ăn mừng thành quả chung.",
+        "reversed": "Nội bộ chia phe, chuyện phiếm ảnh hưởng công việc."
       },
       "finance": {
-        "upright": "Có khoản thu đáng mừng.",
-        "reversed": "Chi cho ăn chơi quá đà."
+        "upright": "Thu nhập nhờ cộng đồng, sự kiện, các mối quan hệ.",
+        "reversed": "Chi quá tay cho tiệc tùng, ăn chơi."
       },
       "health": {
-        "upright": "Tinh thần phấn chấn.",
-        "reversed": "Ăn uống, tiệc tùng quá mức."
+        "upright": "Tinh thần khỏe nhờ gặp gỡ bạn bè.",
+        "reversed": "Liên tiếp tiệc tùng, rượu bia, thức khuya khiến cơ thể đuối dần."
+      },
+      "study": {
+        "upright": "Học nhóm vui và hiệu quả; bạn bè cùng ôn, cùng ăn mừng khi qua môn.",
+        "reversed": "Học nhóm thành tụ tập chơi, hoặc nhóm chia phe."
       },
       "advice": "Ăn mừng cùng những người thật lòng với bạn.",
       "imagery": "Ba người phụ nữ nâng cốc nhảy múa giữa vườn hoa quả."
@@ -1900,20 +2056,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Chán nản, không thấy điều tốt trước mắt.",
-        "reversed": "Bắt đầu mở lòng trở lại."
+        "upright": "Thờ ơ, chán chường; không để ý sự quan tâm đang được trao tới.",
+        "reversed": "Thoát khỏi thờ ơ, bắt đầu nhận ra người hoặc điều từng bị bỏ qua."
       },
       "career": {
-        "upright": "Mất động lực, bỏ lỡ cơ hội.",
-        "reversed": "Nhận ra cơ hội mới."
+        "upright": "Chán việc hiện tại, gạt đi cơ hội vì thấy chưa đủ hấp dẫn.",
+        "reversed": "Mở lòng lại với cơ hội mới sau một thời gian chững."
       },
       "finance": {
-        "upright": "Bỏ qua cơ hội kiếm tiền.",
-        "reversed": "Tìm ra hướng mới."
+        "upright": "Bỏ lỡ cơ hội vì không chú ý hoặc không hứng thú.",
+        "reversed": "Nhận ra cơ hội trước đây đã từng bỏ qua."
       },
       "health": {
-        "upright": "Uể oải, thiếu năng lượng.",
-        "reversed": "Dần lấy lại năng lượng."
+        "upright": "Uể oải, thiếu động lực vận động.",
+        "reversed": "Năng lượng và hứng thú dần trở lại."
+      },
+      "study": {
+        "upright": "Chán môn học, bỏ qua lời khuyên hay cơ hội học thêm đang có sẵn.",
+        "reversed": "Hứng thú dần quay lại, nhận ra cơ hội học từng bỏ qua."
       },
       "advice": "Hãy nhìn lên, có một chiếc cốc đang được trao cho bạn.",
       "imagery": "Người ngồi khoanh tay dưới gốc cây, trước mặt ba chiếc cốc, một bàn tay từ mây đưa thêm cốc thứ tư."
@@ -1948,20 +2108,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Đau buồn vì mất mát hoặc chia tay.",
-        "reversed": "Dần vượt qua, mở lòng lại."
+        "upright": "Tiếc nuối điều đã mất mà quên những gì vẫn còn ở lại.",
+        "reversed": "Bắt đầu chấp nhận mất mát và sẵn sàng bước tiếp."
       },
       "career": {
-        "upright": "Thất vọng vì dự án thất bại.",
-        "reversed": "Rút kinh nghiệm, làm lại."
+        "upright": "Thất vọng vì một kế hoạch hỏng; vẫn còn phần cứu vãn được.",
+        "reversed": "Rút ra bài học và xoay sang hướng khác."
       },
       "finance": {
-        "upright": "Mất tiền, tiếc nuối.",
-        "reversed": "Dần lấy lại cân bằng."
+        "upright": "Mất một phần; phần còn lại vẫn đủ để làm lại.",
+        "reversed": "Phục hồi dần sau khoản thiệt hại."
       },
       "health": {
-        "upright": "Buồn bã ảnh hưởng sức khỏe.",
-        "reversed": "Hồi phục tinh thần."
+        "upright": "Nỗi buồn kéo dài làm tinh thần nặng nề.",
+        "reversed": "Tinh thần hồi lại, lòng nhẹ hơn."
+      },
+      "study": {
+        "upright": "Buồn vì điểm kém hoặc trượt môn; vẫn còn cơ hội thi lại, học lại.",
+        "reversed": "Chấp nhận kết quả, bắt đầu ôn lại phần đã hỏng."
       },
       "advice": "Hai chiếc cốc vẫn còn đứng sau lưng bạn.",
       "imagery": "Người mặc áo choàng đen cúi nhìn ba chiếc cốc đổ, sau lưng còn hai chiếc nguyên vẹn."
@@ -1996,20 +2160,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Người cũ quay lại hoặc tình cảm trong sáng.",
-        "reversed": "Níu kéo quá khứ."
+        "upright": "Kỷ niệm ngọt ngào, người cũ xuất hiện, hoặc một tình cảm hồn nhiên.",
+        "reversed": "Kẹt trong quá khứ, so người mới với người cũ."
       },
       "career": {
-        "upright": "Kỹ năng cũ có ích, gặp lại người quen.",
-        "reversed": "Không chịu đổi mới."
+        "upright": "Quay lại việc cũ, gặp lại đồng nghiệp hoặc khách quen xưa.",
+        "reversed": "Cách làm cũ không còn hợp, cần cập nhật."
       },
       "finance": {
-        "upright": "Nhận hỗ trợ từ gia đình.",
-        "reversed": "Tiêu vì hoài niệm."
+        "upright": "Được gia đình hỗ trợ, hoặc một nguồn tiền cũ quay lại.",
+        "reversed": "Bám vào thói quen tiêu tiền cũ không còn hiệu quả."
       },
       "health": {
-        "upright": "Thư thái, vui vẻ.",
-        "reversed": "Gánh nặng cảm xúc cũ."
+        "upright": "Thư giãn nhờ những điều quen thuộc, gần gũi.",
+        "reversed": "Níu giữ thói quen cũ không tốt cho mình."
+      },
+      "study": {
+        "upright": "Ôn lại kiến thức nền cũ, gặp lại thầy cô hoặc bạn học xưa giúp đỡ.",
+        "reversed": "Bám cách học thời phổ thông không còn hợp với cấp học mới."
       },
       "advice": "Trân trọng quá khứ, nhưng đừng sống ở đó.",
       "imagery": "Cậu bé trao cho bé gái chiếc cốc cắm hoa trong sân một ngôi nhà cổ."
@@ -2044,20 +2212,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Nhiều lựa chọn, dễ ảo tưởng.",
-        "reversed": "Nhìn rõ điều mình thực sự muốn."
+        "upright": "Nhiều lựa chọn, hoặc mơ về một người lý tưởng hơn người thật.",
+        "reversed": "Tỉnh mộng, nhìn rõ mình thật sự muốn gì trong tình cảm."
       },
       "career": {
-        "upright": "Quá nhiều ý tưởng, khó chọn.",
-        "reversed": "Tập trung vào một hướng."
+        "upright": "Quá nhiều hướng đi hấp dẫn, khó chọn cái thực tế.",
+        "reversed": "Gạt bỏ ảo tưởng, chọn một hướng rõ ràng."
       },
       "finance": {
-        "upright": "Cẩn thận ảo tưởng làm giàu.",
-        "reversed": "Thực tế hơn về tiền."
+        "upright": "Cơ hội lấp lánh nhưng có thể là ảo; dè chừng lời hứa lãi cao.",
+        "reversed": "Nhìn ra chiêu trò, tránh được một quyết định sai."
       },
       "health": {
-        "upright": "Mơ màng, thiếu tập trung.",
-        "reversed": "Tỉnh táo, cải thiện."
+        "upright": "Tâm trí phân tán, khó tập trung.",
+        "reversed": "Đầu óc sáng ra, biết mình cần gì."
+      },
+      "study": {
+        "upright": "Quá nhiều lựa chọn ngành, khóa học, tài liệu; dễ ôm mộng mà không chọn.",
+        "reversed": "Gạt bớt lựa chọn viển vông, tập trung vào một hướng cụ thể."
       },
       "advice": "Không phải mọi chiếc cốc đều chứa điều bạn nghĩ.",
       "imagery": "Người đứng trước bảy chiếc cốc lơ lửng trong mây, mỗi chiếc chứa một thứ kỳ lạ."
@@ -2092,20 +2264,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Rời bỏ mối quan hệ không còn ý nghĩa.",
-        "reversed": "Lưỡng lự, sợ đi."
+        "upright": "Rời khỏi mối quan hệ không còn nuôi dưỡng mình.",
+        "reversed": "Muốn đi nhưng cứ quay lại, hoặc sợ phải ra đi."
       },
       "career": {
-        "upright": "Rời việc để tìm ý nghĩa hơn.",
-        "reversed": "Mắc kẹt vì sợ thay đổi."
+        "upright": "Rời công việc ổn định để tìm điều có ý nghĩa hơn.",
+        "reversed": "Do dự, chưa dám rời việc không còn phù hợp."
       },
       "finance": {
-        "upright": "Từ bỏ khoản đầu tư không hiệu quả.",
-        "reversed": "Tiếc tiền nên chần chừ."
+        "upright": "Chấp nhận bỏ khoản đầu tư sai để đi tiếp.",
+        "reversed": "Biết khoản đầu tư đã sai nhưng cứ níu vì tiếc số tiền đã bỏ ra."
       },
       "health": {
-        "upright": "Cần nghỉ ngơi, thay đổi môi trường.",
-        "reversed": "Kiệt sức vì níu giữ."
+        "upright": "Cần tách khỏi môi trường gây mệt để nghỉ ngơi.",
+        "reversed": "Biết cần thay đổi nhưng chưa làm."
+      },
+      "study": {
+        "upright": "Rời bỏ ngành hay khóa học không còn hợp để tìm hướng có ý nghĩa hơn.",
+        "reversed": "Muốn đổi ngành nhưng sợ phí thời gian đã học nên cứ ở lại."
       },
       "advice": "Ra đi không phải là thất bại khi điều cũ đã cạn.",
       "imagery": "Người khoác áo đỏ quay lưng với tám chiếc cốc, đi về phía núi dưới ánh trăng."
@@ -2140,20 +2316,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Ước nguyện thành, tình cảm viên mãn.",
-        "reversed": "Kỳ vọng phi thực tế."
+        "upright": "Hài lòng; điều mong ước trong tình cảm thành hiện thực.",
+        "reversed": "Thỏa mãn bề ngoài, bên trong vẫn thấy thiếu."
       },
       "career": {
-        "upright": "Đạt điều mong muốn.",
-        "reversed": "Hài lòng giả tạo."
+        "upright": "Đạt được điều mong muốn, hài lòng với kết quả.",
+        "reversed": "Hài lòng sớm với kết quả hiện có nên chững lại, không đặt mục tiêu mới."
       },
       "finance": {
-        "upright": "Tài chính dư dả.",
-        "reversed": "Hưởng thụ quá đà."
+        "upright": "Dư dả, có thể tự thưởng cho mình một món đã ao ước lâu.",
+        "reversed": "Tiêu xài quá tay vì thấy mình đủ."
       },
       "health": {
-        "upright": "Khỏe mạnh, vui vẻ.",
-        "reversed": "Ăn uống quá mức."
+        "upright": "Khỏe khoắn, tận hưởng cuộc sống.",
+        "reversed": "Hưởng thụ ăn uống quá đà; cái sướng trước mắt lấn át sức khỏe lâu dài."
+      },
+      "study": {
+        "upright": "Đạt được kết quả mong muốn: đỗ nguyện vọng, điểm như ý.",
+        "reversed": "Hài lòng sớm nên chủ quan, bỏ bê môn tiếp theo."
       },
       "advice": "Hãy tận hưởng điều ước vừa thành.",
       "imagery": "Người đàn ông khoanh tay mãn nguyện, phía sau là chín chiếc cốc xếp hàng."
@@ -2188,20 +2368,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Hạnh phúc gia đình, tình cảm bền vững.",
-        "reversed": "Bất hòa, mất kết nối."
+        "upright": "Hạnh phúc gia đình, gắn bó lâu dài dưới một mái nhà.",
+        "reversed": "Bất hòa trong nhà; hạnh phúc bên ngoài khác với bên trong."
       },
       "career": {
-        "upright": "Môi trường làm việc như gia đình.",
-        "reversed": "Mất cân bằng công việc và gia đình."
+        "upright": "Môi trường làm việc như gia đình, cân bằng được việc và nhà.",
+        "reversed": "Công việc lấn sang hạnh phúc gia đình."
       },
       "finance": {
-        "upright": "Ổn định, đủ đầy cho gia đình.",
-        "reversed": "Bất đồng tiền bạc trong nhà."
+        "upright": "Tài chính gia đình ổn định, đủ vun vén.",
+        "reversed": "Mâu thuẫn tiền bạc giữa những người trong nhà."
       },
       "health": {
-        "upright": "Bình an, khỏe mạnh.",
-        "reversed": "Căng thẳng gia đình."
+        "upright": "Bình yên tinh thần nhờ gia đình.",
+        "reversed": "Bầu không khí căng trong nhà làm mất ngủ, mất bình yên."
+      },
+      "study": {
+        "upright": "Gia đình ủng hộ việc học; học trong không khí êm ấm.",
+        "reversed": "Bất đồng với gia đình về ngành học hoặc kỳ vọng điểm số."
       },
       "advice": "Hạnh phúc là những người đang ở cạnh bạn.",
       "imagery": "Đôi vợ chồng dang tay dưới cầu vồng mười chiếc cốc, hai đứa trẻ nhảy múa."
@@ -2236,20 +2420,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Lời tỏ tình bất ngờ, tình cảm trong sáng.",
-        "reversed": "Cảm xúc thất thường."
+        "upright": "Lời tỏ tình bất ngờ, tin nhắn dễ thương, cảm xúc ngây thơ.",
+        "reversed": "Cảm xúc non nớt, dễ tổn thương vì chuyện nhỏ."
       },
       "career": {
-        "upright": "Ý tưởng sáng tạo, tin tốt.",
-        "reversed": "Thiếu nghiêm túc."
+        "upright": "Ý tưởng sáng tạo bất ngờ; hợp với nghề nghệ thuật.",
+        "reversed": "Ý tưởng mơ mộng, thiếu thực tế."
       },
       "finance": {
-        "upright": "Khoản tiền bất ngờ nhỏ.",
-        "reversed": "Chi tiêu vì cảm xúc."
+        "upright": "Một khoản tiền nhỏ bất ngờ hoặc quà tặng.",
+        "reversed": "Tiêu tiền theo cảm xúc nhất thời."
       },
       "health": {
-        "upright": "Tinh thần nhẹ nhàng.",
-        "reversed": "Nhạy cảm, dễ buồn."
+        "upright": "Một niềm vui nhỏ, bất ngờ làm tinh thần nhẹ hẳn; hợp với vẽ, viết, nghe nhạc.",
+        "reversed": "Dễ xúc động, nhạy cảm quá mức."
+      },
+      "study": {
+        "upright": "Ý tưởng sáng tạo bất ngờ cho bài luận, đồ án, môn nghệ thuật.",
+        "reversed": "Mơ mộng trong giờ học, dễ tủi thân khi bị góp ý."
       },
       "advice": "Để trí tưởng tượng dẫn lối.",
       "imagery": "Chàng trai trẻ nhìn chú cá nhô lên từ chiếc cốc."
@@ -2284,20 +2472,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Người lãng mạn, lời mời hẹn hò.",
-        "reversed": "Hứa hẹn thiếu thực tế."
+        "upright": "Người lãng mạn, lời tỏ tình hoặc lời mời hẹn hò.",
+        "reversed": "Hứa hẹn ngọt ngào nhưng không thực hiện."
       },
       "career": {
-        "upright": "Đề nghị hấp dẫn.",
-        "reversed": "Thiếu thực tế."
+        "upright": "Lời mời hợp tác hấp dẫn; nghề sáng tạo thăng hoa.",
+        "reversed": "Mơ mộng nhiều hơn làm, thiếu thực tế."
       },
       "finance": {
-        "upright": "Đề xuất tài chính hấp dẫn.",
-        "reversed": "Lời mời quá đẹp."
+        "upright": "Một đề nghị tài chính hấp dẫn, cần đọc kỹ.",
+        "reversed": "Lời mời đầu tư nghe hay nhưng thiếu cơ sở."
       },
       "health": {
-        "upright": "Tinh thần tốt.",
-        "reversed": "Cảm xúc thất thường."
+        "upright": "Cảm xúc tích cực giúp hồi phục.",
+        "reversed": "Tâm trạng lên xuống thất thường."
+      },
+      "study": {
+        "upright": "Lời mời tham gia dự án, cuộc thi sáng tạo đúng sở thích.",
+        "reversed": "Thích ý tưởng hay nhưng ngại phần việc khô khan để hoàn thành."
       },
       "advice": "Theo trái tim, nhưng giữ đầu óc tỉnh táo.",
       "imagery": "Hiệp sĩ cưỡi ngựa trắng thong thả, tay cầm chiếc cốc như dâng lời mời."
@@ -2332,20 +2524,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Thấu hiểu, yêu thương chân thành.",
-        "reversed": "Phụ thuộc cảm xúc."
+        "upright": "Thấu hiểu, chăm sóc, biết lắng nghe sâu.",
+        "reversed": "Hy sinh quá mức, quên chăm cho cảm xúc của chính mình."
       },
       "career": {
-        "upright": "Làm tốt công việc chăm sóc, sáng tạo.",
-        "reversed": "Quá tải cảm xúc."
+        "upright": "Hợp nghề chăm sóc, tư vấn; trực giác nhạy.",
+        "reversed": "Bị cảm xúc người khác cuốn theo, khó tách công tư."
       },
       "finance": {
-        "upright": "Chi tiêu tình cảm.",
-        "reversed": "Thiếu nguyên tắc tài chính."
+        "upright": "Quản lý tiền bằng trực giác; chi nhiều cho người thân.",
+        "reversed": "Cho vay hoặc chi tiền vì cả nể."
       },
       "health": {
-        "upright": "Chăm sóc tinh thần.",
-        "reversed": "Kiệt sức vì lo cho người khác."
+        "upright": "Tinh thần dịu lại; hợp để chăm sóc bản thân.",
+        "reversed": "Mệt vì gánh cảm xúc của người khác."
+      },
+      "study": {
+        "upright": "Học tốt nhờ đồng cảm; hợp tâm lý, giáo dục, y tế, nghệ thuật.",
+        "reversed": "Bị cảm xúc chi phối, chuyện riêng làm mất tập trung học."
       },
       "advice": "Lòng trắc ẩn bắt đầu từ chính bạn.",
       "imagery": "Nữ hoàng ngồi bên bờ biển, ngắm chiếc cốc có nắp được trang trí công phu."
@@ -2380,20 +2576,24 @@
       "element": "Nước",
       "astrology": null,
       "love": {
-        "upright": "Người bạn đời điềm tĩnh, chín chắn.",
-        "reversed": "Lạnh lùng hoặc thao túng."
+        "upright": "Người chín chắn, điềm tĩnh, giữ được cảm xúc cân bằng.",
+        "reversed": "Kìm nén quá mức, hoặc dùng cảm xúc để điều khiển người kia."
       },
       "career": {
-        "upright": "Lãnh đạo bằng sự thấu hiểu.",
-        "reversed": "Kìm nén cảm xúc."
+        "upright": "Dẫn dắt bằng sự thấu hiểu; vững vàng khi có biến.",
+        "reversed": "Lạnh lùng, hoặc dễ mất bình tĩnh dưới áp lực."
       },
       "finance": {
-        "upright": "Ổn định, khôn ngoan.",
-        "reversed": "Chi vì cảm xúc."
+        "upright": "Quản lý tiền điềm tĩnh, không để cảm xúc chi phối.",
+        "reversed": "Quyết định tiền bạc theo cảm xúc."
       },
       "health": {
-        "upright": "Cân bằng thân tâm.",
-        "reversed": "Kìm nén gây căng thẳng."
+        "upright": "Cân bằng giữa lý trí và cảm xúc.",
+        "reversed": "Dồn nén lâu ngày thành căng thẳng."
+      },
+      "study": {
+        "upright": "Giữ bình tĩnh trong phòng thi; cân bằng tốt giữa áp lực và cảm xúc.",
+        "reversed": "Dồn nén lo lắng, đến lúc thi thì mất bình tĩnh."
       },
       "advice": "Giữ đầu lạnh và trái tim ấm.",
       "imagery": "Nhà vua ngồi trên ngai giữa biển động, tay cầm cốc và quyền trượng."
@@ -2428,20 +2628,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Nói thẳng, rõ ràng trong tình cảm.",
-        "reversed": "Lời nói gây tổn thương."
+        "upright": "Một cuộc nói chuyện thẳng thắn làm rõ mọi thứ giữa hai người.",
+        "reversed": "Lời nói quá sắc gây tổn thương, hoặc hiểu lầm vì không nói rõ."
       },
       "career": {
-        "upright": "Ý tưởng đột phá, quyết định sáng suốt.",
-        "reversed": "Rối trí, thiếu thông tin."
+        "upright": "Ý tưởng đột phá, tư duy sắc bén, quyết định rõ ràng.",
+        "reversed": "Thông tin rối, quyết định vội khi chưa đủ dữ kiện."
       },
       "finance": {
-        "upright": "Quyết định tài chính rõ ràng.",
-        "reversed": "Thông tin sai lệch."
+        "upright": "Nhìn thẳng con số thật, quyết định tiền bạc dứt khoát.",
+        "reversed": "Thông tin sai lệch; dễ quyết sai vì nghe theo người khác."
       },
       "health": {
-        "upright": "Đầu óc minh mẫn.",
-        "reversed": "Căng thẳng, đau đầu."
+        "upright": "Đầu óc minh mẫn, nhìn rõ vấn đề của cơ thể.",
+        "reversed": "Suy nghĩ quá nhiều khiến đầu óc căng."
+      },
+      "study": {
+        "upright": "Đầu óc sáng ra, hiểu được phần khó từng làm mình kẹt; hợp làm bài cần tư duy.",
+        "reversed": "Thông tin rối, hiểu sai đề hoặc sai bản chất khái niệm."
       },
       "advice": "Sự thật cắt xuyên mọi sương mù.",
       "imagery": "Bàn tay từ mây nắm thanh kiếm dựng đứng, đầu kiếm xuyên qua vương miện."
@@ -2476,20 +2680,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Né tránh cảm xúc, khó quyết định.",
-        "reversed": "Buộc phải đối mặt."
+        "upright": "Đứng giữa hai lựa chọn mà bịt mắt không muốn đối diện.",
+        "reversed": "Buộc phải quyết, hoặc sự thật lộ ra phá thế giằng co."
       },
       "career": {
-        "upright": "Bế tắc trước hai lựa chọn.",
-        "reversed": "Quá tải thông tin."
+        "upright": "Giằng co giữa hai phương án, trì hoãn quyết định.",
+        "reversed": "Thông tin mới giúp gỡ thế kẹt."
       },
       "finance": {
-        "upright": "Do dự về tài chính.",
-        "reversed": "Phải quyết định."
+        "upright": "Phân vân giữa hai khoản chi nên cứ đứng im chờ.",
+        "reversed": "Khoản quyết định bị hoãn nay phải giải quyết."
       },
       "health": {
-        "upright": "Căng thẳng do dồn nén.",
-        "reversed": "Bắt đầu giải tỏa."
+        "upright": "Né tránh chuyện sức khỏe, chưa muốn đi kiểm tra.",
+        "reversed": "Chịu đối diện vấn đề và bắt đầu xử lý."
+      },
+      "study": {
+        "upright": "Phân vân giữa hai môn, hai ngành, hai phương án ôn mà không quyết.",
+        "reversed": "Buộc phải chọn, hoặc có thêm thông tin giúp quyết dứt khoát."
       },
       "advice": "Tháo khăn bịt mắt; nhìn thẳng vào lựa chọn.",
       "imagery": "Người phụ nữ bịt mắt ngồi bắt chéo hai thanh kiếm trước ngực, sau lưng là biển."
@@ -2524,20 +2732,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Đau lòng, phản bội hoặc chia tay.",
-        "reversed": "Dần chữa lành."
+        "upright": "Đau lòng vì một sự thật, lời nói tổn thương hoặc chia tay.",
+        "reversed": "Vết thương lòng đang lành, bắt đầu tha thứ được."
       },
       "career": {
-        "upright": "Thất vọng, bị chỉ trích.",
-        "reversed": "Vượt qua tổn thương."
+        "upright": "Thất vọng, bị từ chối hoặc bị phê bình nặng.",
+        "reversed": "Vượt qua thất vọng và rút được kinh nghiệm."
       },
       "finance": {
-        "upright": "Mất mát tài chính.",
-        "reversed": "Hồi phục dần."
+        "upright": "Thiệt hại vì tin nhầm người, mất tiền gây buồn lòng.",
+        "reversed": "Đã qua cú sốc mất tiền; nỗi đau giảm và bắt đầu tính lại được."
       },
       "health": {
-        "upright": "Đau buồn ảnh hưởng tim mạch, giấc ngủ.",
-        "reversed": "Tinh thần hồi phục."
+        "upright": "Nỗi buồn ảnh hưởng giấc ngủ và tinh thần.",
+        "reversed": "Nỗi đau trong lòng dịu bớt, bắt đầu ngủ và ăn lại bình thường."
+      },
+      "study": {
+        "upright": "Bị điểm kém, bị chê bài hoặc bị loại; đau nhưng chỉ ra đúng chỗ yếu.",
+        "reversed": "Vượt qua nỗi thất vọng về kết quả, bắt đầu sửa từ góp ý."
       },
       "advice": "Cho phép mình buồn, rồi để vết thương lành.",
       "imagery": "Trái tim đỏ bị ba thanh kiếm đâm xuyên giữa trời mưa."
@@ -2572,20 +2784,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Cần khoảng lặng trong mối quan hệ.",
-        "reversed": "Quay lại sau thời gian xa cách."
+        "upright": "Cần khoảng lặng, tạm dừng để nghĩ kỹ về mối quan hệ.",
+        "reversed": "Quay lại sau thời gian tạm xa, hoặc kiệt sức vì không chịu dừng."
       },
       "career": {
-        "upright": "Tạm nghỉ để nạp năng lượng.",
-        "reversed": "Làm quá sức, cần dừng."
+        "upright": "Nghỉ phép, lùi lại để nạp lại sức.",
+        "reversed": "Bị buộc phải dừng, hoặc vẫn làm khi đã cạn sức."
       },
       "finance": {
-        "upright": "Tạm dừng đầu tư.",
-        "reversed": "Vội vàng trở lại."
+        "upright": "Tạm dừng đầu tư, quan sát trước khi hành động.",
+        "reversed": "Chi tiêu trở lại sau thời gian thắt chặt."
       },
       "health": {
-        "upright": "Nghỉ ngơi, hồi phục.",
-        "reversed": "Kiệt sức, mất ngủ."
+        "upright": "Cần nghỉ ngơi, ngủ đủ để hồi phục.",
+        "reversed": "Thiếu ngủ, không chịu cho mình nghỉ."
+      },
+      "study": {
+        "upright": "Cần nghỉ ngơi để đầu óc hồi lại trước khi học tiếp.",
+        "reversed": "Thức khuya ôn liên tục, không chịu nghỉ nên càng học càng kém."
       },
       "advice": "Nghỉ ngơi cũng là một phần của tiến bộ.",
       "imagery": "Hiệp sĩ nằm trên quan tài đá, chắp tay, ba thanh kiếm treo trên tường, một thanh dưới thân."
@@ -2620,20 +2836,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Cãi vã, thắng thua làm tổn thương.",
-        "reversed": "Muốn hòa giải."
+        "upright": "Cãi nhau để thắng; thắng lý nhưng mất tình.",
+        "reversed": "Chịu buông tranh cãi để hòa giải."
       },
       "career": {
-        "upright": "Cạnh tranh không lành mạnh.",
-        "reversed": "Rút lui, hòa giải."
+        "upright": "Thắng bằng mọi giá khiến đồng nghiệp mất lòng.",
+        "reversed": "Rút khỏi cuộc tranh đấu không đáng."
       },
       "finance": {
-        "upright": "Tranh chấp tiền bạc.",
-        "reversed": "Chấp nhận thiệt để êm."
+        "upright": "Được lợi trước mắt nhưng mất uy tín.",
+        "reversed": "Chấp nhận thiệt nhỏ để giữ quan hệ."
       },
       "health": {
-        "upright": "Căng thẳng.",
-        "reversed": "Giải tỏa áp lực."
+        "upright": "Xung đột kéo dài gây căng thẳng.",
+        "reversed": "Buông được căng thẳng sau xung đột."
+      },
+      "study": {
+        "upright": "Cạnh tranh điểm số căng thẳng, thắng bằng mọi giá dễ mất bạn.",
+        "reversed": "Thôi tranh hơn thua, quay về học cho mình."
       },
       "advice": "Thắng một cuộc cãi nhưng mất một người, có đáng không?",
       "imagery": "Người đàn ông nhặt kiếm, cười nhếch mép, hai người khác buồn bã bỏ đi."
@@ -2668,20 +2888,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Vượt qua giai đoạn khó khăn.",
-        "reversed": "Không buông được quá khứ."
+        "upright": "Rời khỏi giai đoạn khó, cùng hướng tới sự bình yên hơn.",
+        "reversed": "Chưa dứt được chuyện cũ, vẫn mang theo gánh nặng."
       },
       "career": {
-        "upright": "Chuyển việc, chuyển nơi làm.",
-        "reversed": "Kế hoạch đi bị trì hoãn."
+        "upright": "Chuyển sang môi trường tốt hơn: đổi việc, đổi nơi làm.",
+        "reversed": "Muốn chuyển sang chỗ mới nhưng còn vướng hợp đồng, nợ ân tình hoặc sợ khởi đầu lại."
       },
       "finance": {
-        "upright": "Tài chính dần ổn định.",
-        "reversed": "Khó khăn kéo dài."
+        "upright": "Tài chính dần ổn sau giai đoạn khó.",
+        "reversed": "Chuyển sang giai đoạn mới mà vẫn kéo theo khoản nợ hay thói quen chi tiêu cũ."
       },
       "health": {
-        "upright": "Hồi phục từ từ.",
-        "reversed": "Chậm hồi phục."
+        "upright": "Hồi phục từ từ, đi đúng hướng.",
+        "reversed": "Muốn rời khỏi môi trường gây mệt nhưng cứ bị kéo lại; phục hồi bị ngắt quãng."
+      },
+      "study": {
+        "upright": "Chuyển sang môi trường học tốt hơn: đổi lớp, đổi trường, đổi phương pháp.",
+        "reversed": "Muốn chuyển nhưng còn vướng điều kiện, thủ tục hoặc sợ bắt đầu lại."
       },
       "advice": "Vùng nước lặng đang ở phía trước.",
       "imagery": "Người lái đò đưa người phụ nữ và đứa trẻ qua sông, sáu thanh kiếm cắm trên thuyền."
@@ -2716,20 +2940,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Có điều giấu giếm hoặc không chung thủy.",
-        "reversed": "Sự thật lộ ra."
+        "upright": "Có điều giấu giếm, thiếu trung thực trong mối quan hệ.",
+        "reversed": "Sự thật lộ ra, hoặc có lời thú nhận."
       },
       "career": {
-        "upright": "Cẩn thận người không trung thực.",
-        "reversed": "Bị phát hiện, thú nhận."
+        "upright": "Có người đi đường tắt hoặc chơi xấu; giữ kỹ tài liệu và ý tưởng.",
+        "reversed": "Bị phát hiện, hoặc chọn làm minh bạch."
       },
       "finance": {
-        "upright": "Cảnh giác lừa đảo.",
-        "reversed": "Lấy lại được tiền."
+        "upright": "Cẩn trọng lừa đảo và chiêu trò tài chính.",
+        "reversed": "Tìm lại được khoản tiền thất lạc, hoặc kịp phát hiện một chiêu lừa."
       },
       "health": {
-        "upright": "Né tránh vấn đề sức khỏe.",
-        "reversed": "Đối mặt và điều trị."
+        "upright": "Giấu triệu chứng, không nói thật về sức khỏe.",
+        "reversed": "Thôi giấu triệu chứng, chịu nói thật với người thân hoặc thầy thuốc."
+      },
+      "study": {
+        "upright": "Cám dỗ đi đường tắt như chép bài, học tủ; rủi ro bị phát hiện cao.",
+        "reversed": "Chọn học thật thay vì gian lận, hoặc thói đối phó bị lộ."
       },
       "advice": "Hãy trung thực, kể cả với chính mình.",
       "imagery": "Người đàn ông rón rén mang năm thanh kiếm rời trại, ngoái nhìn lại."
@@ -2764,20 +2992,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Cảm thấy bị mắc kẹt trong mối quan hệ.",
-        "reversed": "Nhận ra lối thoát."
+        "upright": "Cảm thấy mắc kẹt, tự trói mình bằng nỗi sợ.",
+        "reversed": "Gỡ được nút thắt, nhận ra mình vẫn có lựa chọn."
       },
       "career": {
-        "upright": "Bị giới hạn, bế tắc.",
-        "reversed": "Tìm được hướng đi."
+        "upright": "Cảm giác kẹt trong công việc, không thấy lối ra.",
+        "reversed": "Thoát khỏi lối nghĩ tự giới hạn."
       },
       "finance": {
-        "upright": "Thấy mình bất lực về tài chính.",
-        "reversed": "Giải quyết được vấn đề."
+        "upright": "Thấy như không có lối thoát về tiền, phần lớn do lo âu.",
+        "reversed": "Nhìn lại thì khoản tiền không tệ như mình sợ; có cách gỡ từng phần."
       },
       "health": {
-        "upright": "Lo âu, căng thẳng.",
-        "reversed": "Thoát khỏi lo âu."
+        "upright": "Lo âu làm vai gáy căng cứng, thở nông; nhiều khi chỉ do suy nghĩ quẩn quanh.",
+        "reversed": "Thoát khỏi vòng suy nghĩ tiêu cực, người nhẹ hẳn và ngủ được hơn."
+      },
+      "study": {
+        "upright": "Cảm thấy mình học không nổi, tự giới hạn bằng suy nghĩ tiêu cực.",
+        "reversed": "Nhận ra mình làm được, thoát khỏi suy nghĩ \"mình kém môn này\"."
       },
       "advice": "Dây trói lỏng hơn bạn nghĩ.",
       "imagery": "Người phụ nữ bị bịt mắt, trói lỏng, đứng giữa tám thanh kiếm cắm quanh."
@@ -2812,20 +3044,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Lo lắng quá mức về mối quan hệ.",
-        "reversed": "Nỗi lo dịu dần."
+        "upright": "Lo âu, trằn trọc vì chuyện tình cảm.",
+        "reversed": "Nỗi lo về người kia hóa ra lớn hơn thực tế; nói chuyện thẳng là thấy nhẹ."
       },
       "career": {
-        "upright": "Áp lực, sợ thất bại.",
-        "reversed": "Tìm trợ giúp."
+        "upright": "Áp lực và lo nghĩ quá mức về công việc.",
+        "reversed": "Nhận ra nỗi lo lớn hơn thực tế."
       },
       "finance": {
-        "upright": "Lo lắng về tiền.",
-        "reversed": "Tình hình bớt căng."
+        "upright": "Trằn trọc đêm khuya vì nợ, vì các khoản phải trả.",
+        "reversed": "Viết hết các khoản ra giấy thì thấy xoay xở được; bớt mất ngủ vì tiền."
       },
       "health": {
-        "upright": "Mất ngủ, lo âu.",
-        "reversed": "Tìm hỗ trợ tâm lý."
+        "upright": "Mất ngủ, căng thẳng tinh thần; nên trò chuyện với người tin cậy hoặc chuyên gia.",
+        "reversed": "Cơn lo âu ban đêm dịu dần, giấc ngủ sâu hơn."
+      },
+      "study": {
+        "upright": "Lo âu, mất ngủ trước kỳ thi; nỗi sợ lớn hơn thực tế.",
+        "reversed": "Nỗi lo thi cử dịu dần khi có kế hoạch ôn cụ thể."
       },
       "advice": "Nói nỗi lo của bạn ra thành lời; nó sẽ nhỏ lại.",
       "imagery": "Người ngồi bật dậy trên giường, ôm mặt, chín thanh kiếm treo trên tường tối."
@@ -2860,20 +3096,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Kết thúc đau đớn.",
-        "reversed": "Bắt đầu hồi phục."
+        "upright": "Một mối quan hệ đã khép lại rõ ràng, không còn gì để níu.",
+        "reversed": "Đã qua điểm thấp nhất, bắt đầu gượng dậy."
       },
       "career": {
-        "upright": "Thất bại, chạm đáy.",
-        "reversed": "Đứng dậy làm lại."
+        "upright": "Một giai đoạn công việc kết thúc hẳn.",
+        "reversed": "Đã chạm đáy trong công việc; từ đây chỉ còn đi lên nếu chịu làm lại."
       },
       "finance": {
-        "upright": "Thua lỗ nặng.",
-        "reversed": "Phục hồi dần."
+        "upright": "Chạm đáy tài chính, phải làm lại từ đầu.",
+        "reversed": "Qua điểm thấp nhất về tiền, bắt đầu gom góp lại từ con số nhỏ."
       },
       "health": {
-        "upright": "Kiệt sức.",
-        "reversed": "Hồi phục chậm."
+        "upright": "Đuối sức, cần nghỉ hẳn một thời gian.",
+        "reversed": "Cơ thể bắt đầu hồi lại sau giai đoạn đuối sức; cần đi từng bước nhỏ."
+      },
+      "study": {
+        "upright": "Một kỳ thi hoặc kế hoạch học đã hỏng hẳn; cần làm lại từ đầu.",
+        "reversed": "Qua điểm thấp nhất, bắt đầu học lại với cách mới."
       },
       "advice": "Đáy rồi thì chỉ còn đường đi lên.",
       "imagery": "Người nằm sấp với mười thanh kiếm cắm lưng, chân trời đang hửng sáng."
@@ -2908,20 +3148,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Tìm hiểu nhau qua trò chuyện.",
-        "reversed": "Lời nói làm tổn thương."
+        "upright": "Tò mò tìm hiểu người kia, giao tiếp thẳng thắn.",
+        "reversed": "Lời nói vô ý gây tổn thương, hoặc buôn chuyện sau lưng."
       },
       "career": {
-        "upright": "Học hỏi, nghiên cứu.",
-        "reversed": "Thiếu kế hoạch."
+        "upright": "Ham học, nhanh nhạy; hợp nghiên cứu, tìm hiểu thông tin.",
+        "reversed": "Nói nhiều làm ít, thiếu kín đáo."
       },
       "finance": {
-        "upright": "Tìm hiểu kỹ trước khi đầu tư.",
-        "reversed": "Tin đồn tài chính."
+        "upright": "Chịu khó tìm hiểu, so sánh, hỏi người rành trước khi bỏ tiền.",
+        "reversed": "Xuống tiền theo tin đồn trên mạng hoặc lời rỉ tai chưa kiểm chứng."
       },
       "health": {
-        "upright": "Tỉnh táo, nhanh nhẹn.",
-        "reversed": "Căng thẳng thần kinh."
+        "upright": "Đầu óc tỉnh táo, ham tìm hiểu cách chăm sóc cơ thể cho đúng.",
+        "reversed": "Đọc quá nhiều thông tin sức khỏe trên mạng rồi tự lo lắng."
+      },
+      "study": {
+        "upright": "Ham hỏi, ham tìm hiểu; hợp nghiên cứu, làm bài tìm tài liệu.",
+        "reversed": "Tin vội thông tin trên mạng, học lan man không kiểm chứng."
       },
       "advice": "Đặt câu hỏi, nhưng nghe câu trả lời.",
       "imagery": "Chàng trai trẻ cầm kiếm đứng trên đồi gió lộng, nhìn về phía xa."
@@ -2956,20 +3200,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Thẳng thắn, theo đuổi quyết liệt.",
-        "reversed": "Vội vàng, thiếu tinh tế."
+        "upright": "Một người thẳng thắn, theo đuổi quyết liệt và nói ra điều mình muốn ngay.",
+        "reversed": "Lời nói vội, thiếu tế nhị; tranh luận như đi đánh trận."
       },
       "career": {
-        "upright": "Hành động nhanh, quyết đoán.",
-        "reversed": "Hấp tấp sai lầm."
+        "upright": "Lao vào xử lý vấn đề nhanh và dứt khoát; hợp với việc cần phản ứng gấp.",
+        "reversed": "Làm vội bỏ sót chi tiết, dễ va chạm vì nói thẳng quá."
       },
       "finance": {
-        "upright": "Quyết định nhanh.",
-        "reversed": "Đầu tư vội."
+        "upright": "Chốt nhanh khi cơ hội đã rõ ràng và có số liệu.",
+        "reversed": "Xuống tiền vội theo một tin tức hay lời khuyên chưa kiểm chứng."
       },
       "health": {
-        "upright": "Năng động.",
-        "reversed": "Căng thẳng do vội."
+        "upright": "Phản xạ nhanh, đầu óc tỉnh táo, nhiều năng lượng.",
+        "reversed": "Căng thẳng, làm gì cũng gấp nên dễ va chạm, đau đầu."
+      },
+      "study": {
+        "upright": "Làm bài nhanh, tư duy sắc, hợp môn cần phản xạ và tranh biện.",
+        "reversed": "Làm ẩu, nộp bài vội, tranh luận gay gắt với thầy hoặc bạn."
       },
       "advice": "Tốc độ là sức mạnh khi đi đúng hướng.",
       "imagery": "Hiệp sĩ phi ngựa lao vào gió, giơ cao kiếm, mây bị thổi tung."
@@ -3004,20 +3252,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Độc lập, cần sự thấu hiểu.",
-        "reversed": "Lạnh lùng, cay nghiệt."
+        "upright": "Rõ ràng, độc lập; yêu nhưng giữ ranh giới và nói thật lòng.",
+        "reversed": "Lạnh lùng, cay nghiệt; dùng lời nói sắc để tự vệ sau tổn thương cũ."
       },
       "career": {
-        "upright": "Sắc sảo, giao tiếp rõ ràng.",
-        "reversed": "Khắt khe quá mức."
+        "upright": "Phân tích sắc, đánh giá công bằng; hợp vai trò kiểm tra, biên tập, pháp chế.",
+        "reversed": "Khắt khe quá mức, phê bình làm người khác thu mình."
       },
       "finance": {
-        "upright": "Quản lý tiền khách quan.",
-        "reversed": "Thiếu linh hoạt."
+        "upright": "Quản lý tiền tỉnh táo, đọc kỹ hợp đồng, không bị cảm xúc lôi kéo.",
+        "reversed": "Nghi ngờ quá mức nên bỏ lỡ cơ hội, hoặc chặt chẽ đến keo kiệt."
       },
       "health": {
-        "upright": "Tinh thần minh mẫn.",
-        "reversed": "Kìm nén cảm xúc."
+        "upright": "Tỉnh táo, biết điều gì đang làm mình mệt và cắt bỏ.",
+        "reversed": "Giữ hết trong lòng nên căng thẳng âm ỉ."
+      },
+      "study": {
+        "upright": "Phân tích rõ ràng, viết lập luận chặt; hợp môn cần logic và phản biện.",
+        "reversed": "Khắt khe với bản thân, mỗi lỗi nhỏ đều tự trách."
       },
       "advice": "Nói sự thật với lòng tử tế.",
       "imagery": "Nữ hoàng ngồi nghiêng, giơ kiếm thẳng đứng, tay kia đưa ra như mời gọi."
@@ -3052,20 +3304,24 @@
       "element": "Khí",
       "astrology": null,
       "love": {
-        "upright": "Người lý trí, đáng tin.",
-        "reversed": "Lạnh lùng, kiểm soát."
+        "upright": "Người lý trí, công bằng, nói được làm được.",
+        "reversed": "Lạnh lùng, dùng lý lẽ để áp đặt thay vì thấu hiểu."
       },
       "career": {
-        "upright": "Lãnh đạo bằng trí tuệ, chuyên môn cao.",
-        "reversed": "Lạm quyền."
+        "upright": "Quyết định dựa trên logic và chuyên môn; được tin cậy như người phân xử.",
+        "reversed": "Lạm quyền, hoặc cứng nhắc theo quy định bất chấp hoàn cảnh."
       },
       "finance": {
-        "upright": "Kế hoạch tài chính logic.",
-        "reversed": "Lợi dụng, gian dối."
+        "upright": "Quyết định tiền bạc dựa trên dữ liệu và tư vấn chuyên môn.",
+        "reversed": "Cứng nhắc, hoặc bị người có chuyên môn lợi dụng lòng tin."
       },
       "health": {
-        "upright": "Điều trị theo chuyên gia.",
-        "reversed": "Bỏ qua cảm xúc."
+        "upright": "Lý trí kiểm soát tốt, có kỷ luật trong sinh hoạt.",
+        "reversed": "Đầu óc căng vì gánh quyết định và trách nhiệm."
+      },
+      "study": {
+        "upright": "Nắm vững lý thuyết, giải thích được bản chất; hợp vai trò dạy lại cho người khác.",
+        "reversed": "Cứng nhắc theo công thức, khó thích nghi với dạng bài mới."
       },
       "advice": "Để lý trí dẫn đường, nhưng đừng quên con người.",
       "imagery": "Nhà vua ngồi chính diện trên ngai, cầm kiếm hơi nghiêng, nền trời có bướm và trăng lưỡi liềm."
@@ -3100,20 +3356,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Mối quan hệ ổn định, thực tế.",
-        "reversed": "Thiếu nền tảng."
+        "upright": "Một mối quan hệ khởi đầu chắc chắn, thực tế, có thể tính chuyện lâu dài.",
+        "reversed": "Có cảm tình nhưng thiếu nền tảng thực tế: khác biệt về hoàn cảnh, tiền bạc, nơi ở."
       },
       "career": {
-        "upright": "Cơ hội việc làm, dự án mới.",
-        "reversed": "Bỏ lỡ cơ hội."
+        "upright": "Một cơ hội việc làm hay dự án có thật, cầm nắm được: lời mời, hợp đồng, khách hàng đầu tiên.",
+        "reversed": "Cơ hội có nhưng tuột mất vì chuẩn bị chưa kỹ hoặc chần chừ."
       },
       "finance": {
-        "upright": "Khoản thu mới, khởi đầu tài chính.",
-        "reversed": "Kế hoạch tài chính kém."
+        "upright": "Một khoản thu mới hoặc nền móng tài chính tốt để bắt đầu tích lũy.",
+        "reversed": "Kế hoạch tiền bạc chưa thực tế; khoản đầu tư còn non."
       },
       "health": {
-        "upright": "Sức khỏe ổn định.",
-        "reversed": "Lơ là thói quen tốt."
+        "upright": "Cơ thể khỏe, hợp để bắt đầu một nề nếp ăn uống, vận động bền vững.",
+        "reversed": "Lơ là những thói quen nền tảng: ăn uống thất thường, ít vận động."
+      },
+      "study": {
+        "upright": "Cơ hội học thực tế: học bổng, khóa học có chứng chỉ, chỗ thực tập.",
+        "reversed": "Cơ hội học tuột mất vì chuẩn bị hồ sơ chưa kỹ."
       },
       "advice": "Gieo một hạt giống thực tế hôm nay.",
       "imagery": "Bàn tay từ mây nâng đồng tiền vàng, bên dưới là khu vườn có cổng hoa."
@@ -3148,20 +3408,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Cân bằng thời gian cho tình yêu.",
-        "reversed": "Quá bận nên lơ là nhau."
+        "upright": "Cân bằng tình cảm với công việc và chuyện khác; vẫn xoay xở được nếu linh hoạt.",
+        "reversed": "Quá bận để dành thời gian cho nhau; tình cảm bị đẩy xuống cuối danh sách."
       },
       "career": {
-        "upright": "Xoay xở nhiều việc.",
-        "reversed": "Quá tải."
+        "upright": "Tung hứng nhiều việc cùng lúc, vẫn ổn nhờ linh hoạt sắp xếp ưu tiên.",
+        "reversed": "Ôm quá nhiều việc, bắt đầu rơi rớt hạn chót."
       },
       "finance": {
-        "upright": "Cân đối thu chi.",
-        "reversed": "Mất cân bằng tài chính."
+        "upright": "Xoay vòng các khoản thu chi, lấy chỗ này bù chỗ kia vẫn cân được.",
+        "reversed": "Dòng tiền rối, khoản này chồng khoản kia, dễ hụt."
       },
       "health": {
-        "upright": "Cân bằng sinh hoạt.",
-        "reversed": "Mệt mỏi vì bận rộn."
+        "upright": "Giữ được nhịp sống dù bận, biết chen thời gian nghỉ.",
+        "reversed": "Mất cân bằng giữa làm và nghỉ, cơ thể bắt đầu mệt."
+      },
+      "study": {
+        "upright": "Xoay xở giữa học và làm thêm, vẫn cân được nếu sắp xếp ưu tiên.",
+        "reversed": "Làm thêm lấn sang giờ học, điểm bắt đầu tụt."
       },
       "advice": "Linh hoạt là chìa khóa để giữ thăng bằng.",
       "imagery": "Chàng trai vừa nhảy vừa tung hứng hai đồng tiền nối bằng dải vô cực, phía sau là sóng lớn."
@@ -3196,20 +3460,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Cùng nhau xây dựng mối quan hệ.",
-        "reversed": "Thiếu nỗ lực chung."
+        "upright": "Hai người cùng xây dựng, góp sức và học hỏi từ nhau.",
+        "reversed": "Không cùng nhịp: một người góp sức, người kia đứng ngoài."
       },
       "career": {
-        "upright": "Làm việc nhóm hiệu quả, được ghi nhận tay nghề.",
-        "reversed": "Phối hợp kém."
+        "upright": "Tay nghề được ghi nhận; làm việc nhóm hiệu quả, mỗi người đúng vai.",
+        "reversed": "Làm nhóm lủng củng, chất lượng kém vì thiếu phối hợp."
       },
       "finance": {
-        "upright": "Thu nhập từ kỹ năng.",
-        "reversed": "Đầu tư thiếu kế hoạch."
+        "upright": "Thu nhập tăng nhờ kỹ năng chuyên môn được trả đúng giá.",
+        "reversed": "Tiền bị phí vì làm lại, sửa sai, hoặc thuê nhầm người."
       },
       "health": {
-        "upright": "Nghe lời khuyên chuyên gia.",
-        "reversed": "Bỏ qua lời khuyên."
+        "upright": "Hợp tập luyện có hướng dẫn, theo một chương trình rõ ràng.",
+        "reversed": "Tập sai cách hoặc thiếu người hướng dẫn nên dễ chấn thương."
+      },
+      "study": {
+        "upright": "Làm đồ án nhóm hiệu quả, được thầy cô hoặc người có nghề góp ý.",
+        "reversed": "Nhóm phối hợp kém, phải làm lại nhiều lần."
       },
       "advice": "Thành quả lớn đến từ nhiều bàn tay.",
       "imagery": "Người thợ đá làm việc trong nhà thờ, hai người cầm bản vẽ đứng bàn bạc."
@@ -3244,20 +3512,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Sở hữu, kiểm soát trong tình cảm.",
-        "reversed": "Học cách buông lỏng."
+        "upright": "Muốn giữ chặt người kia; cần cảm giác an toàn hơn là sự tự do.",
+        "reversed": "Hoặc buông bớt kiểm soát, hoặc sợ mất nên càng ghen, càng giữ."
       },
       "career": {
-        "upright": "Giữ vị trí an toàn.",
-        "reversed": "Sợ thay đổi."
+        "upright": "Giữ vững vị trí, ngại thay đổi; ổn định nhưng khó phát triển.",
+        "reversed": "Bám chặt cách làm cũ, hoặc buộc phải chia sẻ quyền kiểm soát."
       },
       "finance": {
-        "upright": "Tiết kiệm, giữ tiền chặt.",
-        "reversed": "Keo kiệt hoặc chi bừa."
+        "upright": "Tiết kiệm, giữ tiền chặt, ưu tiên an toàn.",
+        "reversed": "Hoặc chi tiêu thoáng trở lại, hoặc giữ tiền đến mức keo kiệt."
       },
       "health": {
-        "upright": "Căng cứng cơ thể.",
-        "reversed": "Buông bỏ căng thẳng."
+        "upright": "Ổn định nhưng cứng nhắc; cơ thể cần thả lỏng.",
+        "reversed": "Căng cứng, giữ căng thẳng trong người lâu ngày."
+      },
+      "study": {
+        "upright": "Bám chắc kiến thức nền, học kỹ những gì đã biết.",
+        "reversed": "Ngại thử cách học mới, giữ khư khư tài liệu và cách làm cũ."
       },
       "advice": "An toàn tốt, nhưng đừng ôm chặt đến nghẹt thở.",
       "imagery": "Người đàn ông ôm chặt đồng tiền, một đồng trên đầu, hai đồng dưới chân."
@@ -3292,20 +3564,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Cảm thấy bị bỏ rơi.",
-        "reversed": "Tìm được sự hỗ trợ."
+        "upright": "Thấy cô đơn hoặc bị bỏ rơi dù đang ở trong mối quan hệ.",
+        "reversed": "Bắt đầu tìm được sự hỗ trợ và hơi ấm trở lại."
       },
       "career": {
-        "upright": "Mất việc, khó khăn.",
-        "reversed": "Dần ổn định."
+        "upright": "Mất việc hoặc khó khăn; sự giúp đỡ có ở gần nhưng chưa được nhận ra.",
+        "reversed": "Dần qua giai đoạn khó, có người chìa tay giúp."
       },
       "finance": {
-        "upright": "Túng thiếu.",
-        "reversed": "Hồi phục tài chính."
+        "upright": "Thiếu hụt, chật vật; nên tìm hỗ trợ thay vì gồng một mình.",
+        "reversed": "Tài chính dần hồi phục sau giai đoạn thiếu thốn."
       },
       "health": {
-        "upright": "Sức khỏe yếu.",
-        "reversed": "Đang hồi phục."
+        "upright": "Thể trạng yếu, cần quan tâm và nghỉ ngơi nhiều hơn.",
+        "reversed": "Thể trạng khá lên khi chịu nhận sự chăm sóc thay vì cố chịu một mình."
+      },
+      "study": {
+        "upright": "Khó khăn về học phí hoặc điều kiện học; hỗ trợ có ở gần nhưng cần chủ động hỏi.",
+        "reversed": "Tìm được nguồn hỗ trợ: học bổng, vay vốn, người giúp kèm."
       },
       "advice": "Sự giúp đỡ ở gần hơn bạn nghĩ; hãy ngước lên.",
       "imagery": "Hai người rách rưới lê bước trong tuyết ngang qua ô cửa kính nhà thờ sáng đèn."
@@ -3340,20 +3616,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Cho và nhận cân bằng.",
-        "reversed": "Một bên cho quá nhiều."
+        "upright": "Cho và nhận cân bằng; cả hai đều quan tâm và chăm sóc nhau.",
+        "reversed": "Một bên cho quá nhiều, hoặc tình cảm gắn với điều kiện, nợ nần."
       },
       "career": {
-        "upright": "Được hỗ trợ, thăng tiến.",
-        "reversed": "Bị lợi dụng."
+        "upright": "Được hỗ trợ, nâng đỡ, hoặc chính bạn là người chia sẻ cơ hội.",
+        "reversed": "Giúp đỡ kèm điều kiện; quan hệ trên dưới bất bình đẳng."
       },
       "finance": {
-        "upright": "Nhận hoặc cho tiền giúp đỡ.",
-        "reversed": "Nợ nần, vay mượn."
+        "upright": "Cho vay, trả nợ, nhận hỗ trợ đúng lúc; dòng tiền cân bằng.",
+        "reversed": "Nợ nần, cho vay không đòi được, hoặc lệ thuộc vào người khác."
       },
       "health": {
-        "upright": "Chia sẻ nguồn lực.",
-        "reversed": "Kiệt sức vì giúp người."
+        "upright": "Cân bằng giữa chăm người khác và chăm bản thân.",
+        "reversed": "Lo cho người khác mà quên chăm mình."
+      },
+      "study": {
+        "upright": "Cho và nhận kiến thức: được kèm, hoặc giảng lại cho bạn để nhớ lâu hơn.",
+        "reversed": "Phụ thuộc vào người khác làm hộ, chép bài của bạn."
       },
       "advice": "Cho đi trong khả năng và với lòng chân thành.",
       "imagery": "Thương nhân cầm cân, phát tiền cho hai người ăn xin quỳ dưới chân."
@@ -3388,20 +3668,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Kiên nhẫn chờ mối quan hệ phát triển.",
-        "reversed": "Đầu tư cảm xúc không đáp lại."
+        "upright": "Đã vun đắp một thời gian, giờ là lúc nhìn lại xem có nên tiếp tục.",
+        "reversed": "Đầu tư cảm xúc nhiều nhưng chưa thấy kết quả, sốt ruột."
       },
       "career": {
-        "upright": "Đánh giá tiến độ, chờ kết quả.",
-        "reversed": "Nóng vội, bỏ cuộc."
+        "upright": "Đánh giá tiến độ giữa chừng; thành quả cần thêm thời gian mới chín.",
+        "reversed": "Nỗ lực chưa xứng với kết quả; cần đổi cách làm."
       },
       "finance": {
-        "upright": "Đầu tư dài hạn.",
-        "reversed": "Lợi nhuận kém."
+        "upright": "Đầu tư dài hạn cần kiên nhẫn, chưa nên rút ra.",
+        "reversed": "Lợi nhuận thấp hơn kỳ vọng; xem lại chiến lược."
       },
       "health": {
-        "upright": "Kiên trì luyện tập.",
-        "reversed": "Thiếu kiên trì."
+        "upright": "Kết quả tập luyện đến chậm nhưng chắc.",
+        "reversed": "Tập mãi chưa thấy thay đổi nên muốn bỏ; cần đo lại cách tập chứ không bỏ hẳn."
+      },
+      "study": {
+        "upright": "Nhìn lại tiến độ giữa kỳ; kết quả cần thêm thời gian mới thấy.",
+        "reversed": "Học nhiều mà điểm không lên; cần đổi cách học chứ không chỉ học thêm giờ."
       },
       "advice": "Cây cần thời gian để ra quả.",
       "imagery": "Người nông dân tựa cuốc nhìn bụi cây treo bảy đồng tiền."
@@ -3436,20 +3720,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Nỗ lực vun đắp.",
-        "reversed": "Ưu tiên công việc hơn tình cảm."
+        "upright": "Chăm chút mối quan hệ từng chút, kiên nhẫn xây dựng.",
+        "reversed": "Bận việc quá nên lơ là người bên cạnh."
       },
       "career": {
-        "upright": "Chăm chỉ, nâng cao tay nghề.",
-        "reversed": "Làm qua loa."
+        "upright": "Rèn tay nghề, tập trung làm kỹ; hợp học thêm kỹ năng.",
+        "reversed": "Làm cho có, thiếu tập trung, hoặc cầu toàn quá mức."
       },
       "finance": {
-        "upright": "Thu nhập đều nhờ chăm chỉ.",
-        "reversed": "Tiêu tốn cho việc không hiệu quả."
+        "upright": "Thu nhập tăng dần nhờ chăm chỉ và tay nghề.",
+        "reversed": "Làm nhiều mà thu ít vì sai cách."
       },
       "health": {
-        "upright": "Thói quen lành mạnh đều đặn.",
-        "reversed": "Làm việc quá sức."
+        "upright": "Kiên trì với thói quen tốt, tiến bộ đều.",
+        "reversed": "Làm việc quá sức, ít vận động."
+      },
+      "study": {
+        "upright": "Luyện tập đều đặn, làm nhiều bài để thành thạo; hợp rèn kỹ năng.",
+        "reversed": "Làm bài cho có, lặp lại mà không sửa lỗi sai."
       },
       "advice": "Từng nhát đục nhỏ làm nên kiệt tác.",
       "imagery": "Người thợ ngồi chăm chú khắc đồng tiền, các đồng tiền hoàn thành treo trên cột."
@@ -3484,20 +3772,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Độc lập, tự tin trong tình yêu.",
-        "reversed": "Phụ thuộc người khác."
+        "upright": "Độc lập, tự tin; yêu vì muốn chứ không vì cần ai đó lấp chỗ trống.",
+        "reversed": "Phụ thuộc vào người khác, hoặc độc lập quá nên cô đơn."
       },
       "career": {
-        "upright": "Thành quả từ nỗ lực.",
-        "reversed": "Thiếu tự chủ."
+        "upright": "Tự chủ trong công việc, gặt hái thành quả từ nỗ lực của chính mình.",
+        "reversed": "Thành công bề ngoài nhưng thiếu ổn định thật sự."
       },
       "finance": {
-        "upright": "Tài chính độc lập, dư dả.",
-        "reversed": "Chi tiêu phô trương."
+        "upright": "Tài chính vững, đủ để tận hưởng những thứ mình thích.",
+        "reversed": "Tiêu xài để chứng tỏ, hoặc phụ thuộc tài chính."
       },
       "health": {
-        "upright": "Sức khỏe tốt, thư thái.",
-        "reversed": "Lơ là chăm sóc."
+        "upright": "Khỏe nhờ lối sống tự chủ, ăn uống có chọn lọc, dành thời gian cho bản thân.",
+        "reversed": "Lơ là sức khỏe vì mải theo đuổi vật chất."
+      },
+      "study": {
+        "upright": "Tự học hiệu quả, chủ động; gặt thành quả từ sự kỷ luật của chính mình.",
+        "reversed": "Học vì bằng cấp để khoe hơn là vì kiến thức."
       },
       "advice": "Tận hưởng thành quả bạn tự xây dựng.",
       "imagery": "Người phụ nữ sang trọng đứng giữa vườn nho, chim ưng đậu trên tay."
@@ -3532,20 +3824,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Mối quan hệ bền vững, hướng tới gia đình.",
-        "reversed": "Bất đồng gia đình."
+        "upright": "Gắn bó lâu dài, tính chuyện gia đình, được người thân ủng hộ.",
+        "reversed": "Mâu thuẫn gia đình về tiền bạc, tài sản, môn đăng hộ đối."
       },
       "career": {
-        "upright": "Sự nghiệp ổn định lâu dài.",
-        "reversed": "Bất ổn công việc."
+        "upright": "Công việc ổn định lâu dài, tổ chức vững, hợp với doanh nghiệp gia đình.",
+        "reversed": "Công ty bất ổn, tranh chấp quyền lợi."
       },
       "finance": {
-        "upright": "Tài sản, thừa kế.",
-        "reversed": "Tranh chấp tài sản."
+        "upright": "Tài sản bền vững: nhà cửa, thừa kế, tích lũy dài hạn.",
+        "reversed": "Tranh chấp tài sản, thừa kế; đầu tư dài hạn có rủi ro."
       },
       "health": {
-        "upright": "Khỏe mạnh, ổn định.",
-        "reversed": "Lo âu gia đình."
+        "upright": "Nền tảng sức khỏe tốt, sinh hoạt ổn định.",
+        "reversed": "Căng thẳng vì áp lực gia đình."
+      },
+      "study": {
+        "upright": "Theo đuổi con đường học lâu dài, bằng cấp có giá trị, được gia đình đầu tư.",
+        "reversed": "Áp lực theo nghề gia đình hoặc kỳ vọng truyền thống về học vấn."
       },
       "advice": "Xây thứ gì đó bền vững cho những người sau.",
       "imagery": "Gia đình ba thế hệ dưới cổng vòm, ông lão vuốt ve hai chú chó, mười đồng tiền xếp hình cây sự sống."
@@ -3580,20 +3876,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Tình cảm chân thành, chậm mà chắc.",
-        "reversed": "Thiếu nghiêm túc."
+        "upright": "Tìm hiểu nhau chậm rãi, nghiêm túc, có ý định thật.",
+        "reversed": "Thiếu chủ động, cứ chần chừ không tiến tới."
       },
       "career": {
-        "upright": "Học kỹ năng mới, cơ hội thực tập.",
-        "reversed": "Trì hoãn học hỏi."
+        "upright": "Học kỹ năng mới, thực tập, cơ hội nghề nghiệp ban đầu.",
+        "reversed": "Học mà không áp dụng, thiếu thực hành."
       },
       "finance": {
-        "upright": "Bắt đầu tiết kiệm.",
-        "reversed": "Chi tiêu thiếu kế hoạch."
+        "upright": "Hợp để bắt đầu tiết kiệm hoặc tìm hiểu đầu tư từ khoản nhỏ.",
+        "reversed": "Lãng phí cơ hội học hỏi về tiền bạc."
       },
       "health": {
-        "upright": "Bắt đầu thói quen tốt.",
-        "reversed": "Lười vận động."
+        "upright": "Bắt đầu thói quen ăn uống, vận động lành mạnh.",
+        "reversed": "Lên kế hoạch ăn uống, tập luyện rất kỹ nhưng không bắt tay làm."
+      },
+      "study": {
+        "upright": "Ham học, chăm chỉ, nghiêm túc với mục tiêu; hợp bắt đầu khóa học mới.",
+        "reversed": "Đặt kế hoạch học rất kỹ nhưng không bắt tay làm."
       },
       "advice": "Bắt đầu từ những bước nhỏ và thực tế.",
       "imagery": "Chàng trai đứng giữa cánh đồng xanh, chăm chú ngắm đồng tiền nâng trên tay."
@@ -3628,20 +3928,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Người đáng tin, tình cảm bền.",
-        "reversed": "Nhàm chán, thiếu lãng mạn."
+        "upright": "Người chung thủy, đáng tin, yêu chậm mà chắc.",
+        "reversed": "Nhàm chán, quá thận trọng nên mối quan hệ dậm chân."
       },
       "career": {
-        "upright": "Làm việc chăm chỉ, đều đặn.",
-        "reversed": "Trì trệ."
+        "upright": "Làm việc cần mẫn, đều đặn; được giao việc vì đáng tin.",
+        "reversed": "Trì trệ, làm theo lối mòn, chậm thích nghi."
       },
       "finance": {
-        "upright": "Tích lũy đều.",
-        "reversed": "Quá thận trọng, bỏ lỡ."
+        "upright": "Tích lũy đều đặn, từng bước một.",
+        "reversed": "Quá dè dặt nên lỡ cơ hội, hoặc tiền nằm im không sinh lời."
       },
       "health": {
-        "upright": "Duy trì thói quen tốt.",
-        "reversed": "Lười vận động."
+        "upright": "Bền bỉ với một nhịp sinh hoạt đều đặn: ngủ đúng giờ, tập đều, ăn đúng bữa.",
+        "reversed": "Ít vận động, ngại thay đổi lối sống."
+      },
+      "study": {
+        "upright": "Học chậm mà chắc, đều đặn mỗi ngày; kiên trì sẽ vượt qua.",
+        "reversed": "Học theo lối mòn, quá chậm so với lịch thi."
       },
       "advice": "Chậm mà chắc vẫn về đích.",
       "imagery": "Hiệp sĩ ngồi trên con ngựa đen đứng yên, nâng đồng tiền, nhìn cánh đồng đã cày."
@@ -3676,20 +3980,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Chăm sóc, ấm áp, chu đáo.",
-        "reversed": "Lo cho người khác mà quên mình."
+        "upright": "Chăm sóc thực tế, ấm áp; vun vén tổ ấm và lo cho người mình thương.",
+        "reversed": "Lo cho người khác mà quên bản thân, hoặc quan tâm thành kiểm soát."
       },
       "career": {
-        "upright": "Cân bằng công việc và gia đình.",
-        "reversed": "Mất cân bằng."
+        "upright": "Vừa giỏi việc vừa lo được gia đình; quản lý thực tế, chu đáo.",
+        "reversed": "Mất cân bằng giữa việc và nhà, ôm quá nhiều."
       },
       "finance": {
-        "upright": "Quản lý tiền khéo léo.",
-        "reversed": "Chi tiêu vì người khác quá mức."
+        "upright": "Quản lý tiền khéo, chi tiêu hợp lý cho gia đình.",
+        "reversed": "Chi quá nhiều cho người khác, hoặc lo lắng về tiền quá mức."
       },
       "health": {
-        "upright": "Chăm sóc thể chất tốt.",
-        "reversed": "Bỏ bê bản thân."
+        "upright": "Biết chăm sóc cơ thể bằng ăn uống và nghỉ ngơi hợp lý.",
+        "reversed": "Bỏ bê bản thân vì lo cho người khác."
+      },
+      "study": {
+        "upright": "Tạo được góc học thoải mái, cân bằng học với chăm sóc bản thân.",
+        "reversed": "Lo việc nhà, việc người khác mà thiếu thời gian học."
       },
       "advice": "Chăm sóc tổ ấm, và chính bạn nữa.",
       "imagery": "Nữ hoàng ngồi giữa vườn hoa, ôm đồng tiền trong lòng, một chú thỏ ở góc."
@@ -3724,20 +4032,24 @@
       "element": "Đất",
       "astrology": null,
       "love": {
-        "upright": "Người bạn đời vững vàng, chu cấp tốt.",
-        "reversed": "Đặt vật chất lên trên tình cảm."
+        "upright": "Người vững vàng, chu cấp tốt, đem lại cảm giác an toàn.",
+        "reversed": "Coi trọng vật chất hơn cảm xúc, hoặc kiểm soát bằng tiền."
       },
       "career": {
-        "upright": "Thành đạt, kinh doanh tốt.",
-        "reversed": "Tham công tiếc việc."
+        "upright": "Thành công, có tầm ảnh hưởng; giỏi kinh doanh và quản lý.",
+        "reversed": "Tham công tiếc việc, cứng nhắc, chỉ nhìn lợi nhuận."
       },
       "finance": {
-        "upright": "Thịnh vượng, đầu tư khôn ngoan.",
-        "reversed": "Tham lam, rủi ro."
+        "upright": "Tài chính vững mạnh, đầu tư khôn ngoan.",
+        "reversed": "Tham lam, liều lĩnh vì muốn giàu nhanh."
       },
       "health": {
-        "upright": "Ổn định, khỏe mạnh.",
-        "reversed": "Ăn uống quá đà."
+        "upright": "Sức khỏe ổn định, lối sống có nề nếp.",
+        "reversed": "Ăn sang, ngồi nhiều, ít vận động; dư thừa thành gánh nặng cho cơ thể."
+      },
+      "study": {
+        "upright": "Học để ứng dụng thực tế, xây nền cho sự nghiệp vững chắc.",
+        "reversed": "Chỉ học thứ ra tiền, bỏ qua nền tảng cần thiết."
       },
       "advice": "Sự giàu có thật sự là có thể chăm lo cho người khác.",
       "imagery": "Nhà vua mặc áo choàng họa tiết nho ngồi trên ngai đầu bò, tay cầm đồng tiền và quyền trượng."

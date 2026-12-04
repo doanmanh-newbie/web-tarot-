@@ -14,6 +14,7 @@ const TOPICS = [
   ["career", "Công việc"],
   ["finance", "Tài chính"],
   ["health", "Sức khỏe"],
+  ["study", "Học tập"],
 ];
 const TABS = ["Tổng quan", "Chủ đề", "Lời khuyên"];
 
@@ -46,7 +47,8 @@ function Both({ pair, only }) {
 }
 
 // Lớp xem chi tiết: lá bay từ hàng ra giữa (layoutId), rồi thay bằng mô hình 3D kéo xoay được.
-// drawn: { is_reversed, meaning, position_label } khi xem lá vừa bốc; không có thì hiện cả nghĩa xuôi & ngược.
+// drawn: { is_reversed, meaning, position_label, topic? } khi xem lá vừa bốc; không có thì hiện cả nghĩa xuôi & ngược.
+// drawn.topic (vd "Tình cảm"): tab Chủ đề chỉ hiện đúng chủ đề người dùng hỏi, khỏi lan man.
 // onPrev/onNext: chuyển sang lá trước/sau mà không đóng lớp chi tiết (trang lướt bài)
 export default function CardDetail({ card, drawn, layoutId, liked, onToggleLike, onPrev, onNext, onClose }) {
   const [ready, setReady] = useState(false);
@@ -67,6 +69,8 @@ export default function CardDetail({ card, drawn, layoutId, liked, onToggleLike,
 
   const reversed = !!drawn?.is_reversed;
   const only = drawn ? (reversed ? "reversed" : "upright") : null;
+  const asked = TOPICS.filter(([, label]) => label.toLowerCase() === drawn?.topic?.toLowerCase());
+  const topics = asked.length ? asked : TOPICS;
 
   useEffect(() => setReady(false), [card.slug]);
 
@@ -148,7 +152,7 @@ export default function CardDetail({ card, drawn, layoutId, liked, onToggleLike,
               </>
             )}
             {d && tab === 1 &&
-              TOPICS.map(([key, label]) => (
+              topics.map(([key, label]) => (
                 <div key={key}>
                   <h3>{label}</h3>
                   <Both pair={d[key]} only={only} />

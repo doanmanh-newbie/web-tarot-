@@ -33,6 +33,7 @@ def _to_entity(m: ReadingModel) -> Reading:
         created_at=_utc(m.created_at),
         accuracy=m.accuracy,
         prompt_version=m.prompt_version,
+        rated_at=_utc(m.rated_at) if m.rated_at else None,
     )
 
 
@@ -121,18 +122,19 @@ class SqlAlchemyReadingRepository(ReadingRepository, ReadingCounter):
         return _to_entity(model)
 
     def list_interpreted(self) -> list[RatingRow]:
-        # Chỉ lấy 5 cột cần thiết, không nạp lá bài.
+        # Chỉ lấy 6 cột cần thiết, không nạp lá bài.
         # shortcut: nạp hết vào bộ nhớ rồi gom ở Python; khi tới hàng trăm nghìn lượt thì chuyển sang GROUP BY trong SQL
         cols = (ReadingModel.spread_id, ReadingModel.question, ReadingModel.accuracy, ReadingModel.created_at,
-                ReadingModel.prompt_version)
+                ReadingModel.prompt_version, ReadingModel.rated_at)
         stmt = select(*cols).where(ReadingModel.deleted_at.is_(None), ReadingModel.ai_status == AIStatus.DONE.value)
-        return [RatingRow(s, q, a, _utc(c), v) for s, q, a, c, v in self._session.execute(stmt)]
+        return [RatingRow(s, q, a, _utc(c), v, r and _utc(r)) for s, q, a, c, v, r in self._session.execute(stmt)]
 
-    def update_accuracy(self, reading_id: int, accuracy: int) -> Reading:
+    def update_accuracy(self, reading_id: int, accuracy: int, rated_at: datetime) -> Reading:
         model = self._session.get(ReadingModel, reading_id)
         if model is None:
             raise ReadingNotFound(str(reading_id))
         model.accuracy = accuracy
+        model.rated_at = rated_at
         self._session.commit()
         return _to_entity(model)
 

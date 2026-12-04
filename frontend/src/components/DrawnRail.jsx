@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import CardDetail from "./CardDetail.jsx";
+import { splitQuestion } from "./Question.jsx";
 
 const Rail3D = lazy(() => import("./Rail3D.jsx"));
 
@@ -19,6 +20,7 @@ export default function DrawnRail({ reading, revealed = reading.cards.length }) 
   const items = cards.map((c, i) => ({ key: c.position_index, image_url: c.card.image_url, reversed: c.is_reversed, faceDown: i >= revealed }));
   const c = cards[active];
   const shown = active < revealed;
+  const { topic } = splitQuestion(reading.question);
 
   return (
     <div className="drawn-rail">
@@ -47,7 +49,7 @@ export default function DrawnRail({ reading, revealed = reading.cards.length }) 
         {detail && (
           <CardDetail
             card={detail.card}
-            drawn={{ is_reversed: detail.is_reversed, meaning: detail.meaning, position_label: detail.position_label }}
+            drawn={{ is_reversed: detail.is_reversed, meaning: detail.meaning, position_label: detail.position_label, topic }}
             onClose={() => setDetail(null)}
           />
         )}

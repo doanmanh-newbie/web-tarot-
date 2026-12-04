@@ -27,7 +27,7 @@ SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 CARD_FIELDS = (
     "name", "name_vi", "arcana", "suit", "number", "upright_meaning", "reversed_meaning", "image_url", "details"
 )
-TOPICS = ("love", "career", "finance", "health")
+TOPICS = ("love", "career", "finance", "health", "study")
 YES_NO = ("yes", "no", "maybe")
 
 

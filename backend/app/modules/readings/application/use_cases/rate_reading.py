@@ -2,6 +2,7 @@ from app.modules.readings.application.reading_details import ReadingDetails, Rea
 from app.modules.readings.domain.exceptions import InvalidAccuracy, ReadingNotFound
 from app.modules.readings.domain.reading import AIStatus
 from app.modules.readings.domain.reading_repository import ReadingRepository
+from app.shared.application.ports.clock import Clock
 
 
 class RateReading:
@@ -11,9 +12,10 @@ class RateReading:
     - Chỉ chấm khi đã có lời giải (DONE). Chấm lại thì ghi đè điểm cũ.
     """
 
-    def __init__(self, readings: ReadingRepository, builder: ReadingDetailsBuilder) -> None:
+    def __init__(self, readings: ReadingRepository, builder: ReadingDetailsBuilder, clock: Clock) -> None:
         self._readings = readings
         self._builder = builder
+        self._clock = clock
 
     def execute(self, reading_id: int, user_id: int, accuracy: int) -> ReadingDetails:
         if not 0 <= accuracy <= 100:
@@ -23,4 +25,4 @@ class RateReading:
             raise ReadingNotFound(str(reading_id))
         if reading.ai_status is not AIStatus.DONE:
             raise InvalidAccuracy("Lần bốc này chưa có lời giải để đánh giá")
-        return self._builder.build(self._readings.update_accuracy(reading_id, accuracy))
+        return self._builder.build(self._readings.update_accuracy(reading_id, accuracy, self._clock.now()))

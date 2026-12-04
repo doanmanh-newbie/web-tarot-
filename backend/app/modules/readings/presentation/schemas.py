@@ -53,6 +53,7 @@ class ReadingResponse(BaseModel):
     ai_interpretation: str | None       # null khi chưa có: hiện nút "Giải lại"
     cards: list[DrawnCardResponse]
     accuracy: int | None = None         # % người dùng tự chấm; null = chưa chấm
+    rated_at: datetime | None = None    # lúc chấm gần nhất
     disclaimer: str = DISCLAIMER
 
     @classmethod
@@ -66,6 +67,7 @@ class ReadingResponse(BaseModel):
             ai_status=r.ai_status.value,
             ai_interpretation=r.ai_interpretation,
             accuracy=r.accuracy,
+            rated_at=r.rated_at,
             cards=[
                 DrawnCardResponse(
                     position_index=c.position_index,
@@ -123,6 +125,7 @@ class AccuracyStatsResponse(BaseModel):
     by_topic: list[GroupStatResponse]
     by_persona: list[GroupStatResponse]
     by_version: list[GroupStatResponse]  # độ đúng theo phiên bản prompt
+    by_timing: list[GroupStatResponse]   # chấm ngay khi đọc vs chấm lại sau vài ngày
     by_day: list[DayStatResponse]
 
     @classmethod
@@ -137,5 +140,6 @@ class AccuracyStatsResponse(BaseModel):
             by_topic=GroupStatResponse.many(s.by_topic),
             by_persona=GroupStatResponse.many(s.by_persona),
             by_version=GroupStatResponse.many(s.by_version),
+            by_timing=GroupStatResponse.many(s.by_timing),
             by_day=[DayStatResponse(day=d.day, rated=d.rated, average=d.average) for d in s.by_day],
         )

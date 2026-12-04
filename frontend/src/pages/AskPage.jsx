@@ -3,12 +3,13 @@ import { useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { listSpreads } from "../api/spreads.js";
 import { getQuota } from "../api/quota.js";
-import { createReading, reinterpret } from "../api/readings.js";
+import { createReading, streamInterpretation } from "../api/readings.js";
 import QuotaBadge from "../components/QuotaBadge.jsx";
 import LoadingState from "../components/LoadingState.jsx";
 import ErrorMessage from "../components/ErrorMessage.jsx";
 import CardDetail from "../components/CardDetail.jsx";
 import DeckPicker from "../components/DeckPicker.jsx";
+import RecheckBanner from "../components/RecheckBanner.jsx";
 import Interpretation from "../components/Interpretation.jsx";
 import AccuracyRating from "../components/AccuracyRating.jsx";
 
@@ -31,6 +32,26 @@ const PERSONAS = [
   ["phụ huynh", "Phụ huynh"],
   ["người nghỉ hưu", "Nghỉ hưu"],
 ];
+// Câu hỏi mẫu theo chủ đề: bấm để điền, giúp người mới biết hỏi thế nào cho lời giải sát
+const EXAMPLES = {
+  Chung: ["Tháng này tôi nên tập trung vào điều gì?", "Điều gì đang cản trở tôi lúc này?", "Tôi nên buông bỏ điều gì để nhẹ lòng hơn?"],
+  "Tình cảm": ["Mối quan hệ hiện tại của tôi đang đi về đâu?", "Tôi nên làm gì để hai người bớt cãi nhau?", "Có nên mở lòng với người mới không?"],
+  "Công việc": ["Có nên nhận lời mời làm việc mới không?", "Tôi nên cải thiện điều gì để được ghi nhận?", "Dự án sắp tới cần lưu ý điều gì?"],
+  "Tài chính": ["Tôi nên làm gì để bớt chi tiêu lãng phí?", "Có nên đầu tư vào việc kinh doanh nhỏ lúc này?", "Điều gì đang làm tài chính của tôi hụt?"],
+  "Sức khỏe": ["Tôi cần thay đổi thói quen nào để khỏe hơn?", "Điều gì đang làm tôi mệt mỏi?", "Tôi nên cân bằng việc và nghỉ thế nào?"],
+  "Học tập": ["Kỳ này tôi có qua được môn khó nhất không?", "Tôi nên đổi cách học thế nào?", "Có nên đổi ngành hay theo tiếp?"],
+};
+// Nhắc nhẹ (không chặn) khi câu hỏi khó cho lời giải tốt
+const questionHint = (q) => {
+  const t = q.trim().toLowerCase();
+  if (!t) return "";
+  if (/khi nào|bao giờ|ngày nào|năm nào|bao lâu nữa/.test(t))
+    return "Tarot khó đoán mốc thời gian chính xác. Thử hỏi \"Tôi nên làm gì để…\" sẽ có lời giải hữu ích hơn.";
+  if (/nghĩ gì về tôi|có yêu tôi|có thích tôi|có nhớ tôi/.test(t))
+    return "Lá bài nói về bạn rõ hơn về suy nghĩ người khác. Thử hỏi \"Tôi nên làm gì trong mối quan hệ này?\"";
+  if (t.length < 12) return "Câu hỏi càng cụ thể (việc gì, trong khoảng thời gian nào) thì lời giải càng sát.";
+  return "";
+};
 const PERSONA_KEY = "tarot_persona";
 const loadPersona = () => {
   try {
@@ -102,14 +123,17 @@ export default function AskPage() {
   // Lật hết lá rồi mới gọi AI luận giải; người dùng xem lá trong lúc chờ
   const allShown = phase === "reveal" && reading && revealed >= cardCount;
   const needsAi = allShown && reading.ai_status !== "done";
+  const [live, setLive] = useState(""); // chữ AI đang viết dở, hiện dần
   const interpretNow = () => {
     setInterp("loading");
-    reinterpret(readingId)
+    setLive("");
+    streamInterpretation(readingId, setLive)
       .then((r) => {
         setReading(r);
         setInterp(r.ai_status === "done" ? "idle" : "failed");
       })
-      .catch(() => setInterp("failed"));
+      .catch(() => setInterp("failed"))
+      .finally(() => setLive(""));
   };
   useEffect(() => {
     if (needsAi && interp === "idle") interpretNow();
@@ -190,6 +214,7 @@ export default function AskPage() {
         <h1 className="section-title">{phase === "form" ? "Bạn muốn hỏi điều gì?" : `“${question.trim()}”`}</h1>
       </header>
 
+      {phase === "form" && <RecheckBanner />}
       <AnimatePresence mode="wait">
         {phase === "form" ? (
           <motion.form key="ask" className="ask" onSubmit={ready} {...fade}>
@@ -226,6 +251,15 @@ export default function AskPage() {
               )}
               <button className="btn" disabled={!selected || outOfQuota}>✦ Sẵn sàng</button>
             </div>
+            {!question.trim() ? (
+              <div className="examples" aria-label="Câu hỏi mẫu">
+                {EXAMPLES[topic].map((q) => (
+                  <button type="button" key={q} className="example" onClick={() => setQuestion(q)}>{q}</button>
+                ))}
+              </div>
+            ) : (
+              questionHint(question) && <p className="hint small" role="note">{questionHint(question)}</p>
+            )}
             <div className="ask-foot">
               <span className="muted small">{spread?.description}</span>
               <QuotaBadge quota={quota} />
@@ -293,7 +327,7 @@ export default function AskPage() {
               <h2>Lời diễn giải</h2>
               {reading.ai_status === "done" ? (
                 <>
-                  <Interpretation text={reading.ai_interpretation} />
+                  <Interpretation text={reading.ai_interpretation} cards={reading.cards} onCard={setDetail} />
                   <AccuracyRating reading={reading} onRated={setReading} />
                   <div className="row-center">
                     <button className="btn-ghost" onClick={() => navigate(`/readings/${reading.id}`, { state: { reading } })}>Mở trang kết quả</button>
@@ -303,6 +337,10 @@ export default function AskPage() {
                 <div>
                   <p className="muted">AI đang bận hoặc gặp lỗi. Giải lại không tốn thêm lượt.</p>
                   <button className="btn" onClick={interpretNow}>Giải lại</button>
+                </div>
+              ) : live ? (
+                <div className="interp-live" aria-live="polite" aria-busy="true">
+                  <Interpretation text={live} cards={reading.cards} onCard={setDetail} />
                 </div>
               ) : (
                 <div className="interp-loading" role="status">
@@ -321,7 +359,7 @@ export default function AskPage() {
         {detail && (
           <CardDetail
             card={detail.card}
-            drawn={{ is_reversed: detail.is_reversed, meaning: detail.meaning, position_label: detail.position_label }}
+            drawn={{ is_reversed: detail.is_reversed, meaning: detail.meaning, position_label: detail.position_label, topic }}
             onClose={() => setDetail(null)}
           />
         )}

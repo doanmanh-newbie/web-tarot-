@@ -35,7 +35,7 @@ class ReadingRepository(ABC):
         """Mọi reading đã có lời giải (DONE), chưa xóa, của tất cả người dùng: dữ liệu cho thống kê độ đúng."""
 
     @abstractmethod
-    def update_accuracy(self, reading_id: int, accuracy: int) -> Reading: ...
+    def update_accuracy(self, reading_id: int, accuracy: int, rated_at: datetime) -> Reading: ...
 
     @abstractmethod
     def delete(self, reading_id: int) -> None:

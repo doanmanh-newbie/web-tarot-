@@ -19,6 +19,7 @@ class ReadingModel(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
     deleted_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     prompt_version: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    rated_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     accuracy: Mapped[int | None] = mapped_column(SmallInteger, nullable=True)  # % người dùng tự chấm, 0-100
 
     cards: Mapped[list["ReadingCardModel"]] = relationship(

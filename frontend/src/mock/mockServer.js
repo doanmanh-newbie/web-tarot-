@@ -90,6 +90,7 @@ function toResponse(r) {
     ai_status: r.ai_status,
     ai_interpretation: r.ai_interpretation,
     accuracy: r.accuracy ?? null,
+    rated_at: r.rated_at ?? null,
     cards: r.cards.map((rc, i) => {
       const c = card(db, rc.card_id);
       return {
@@ -197,6 +198,7 @@ function handle(method, path, body) {
       if (!Number.isInteger(a) || a < 0 || a > 100) fail(422, "Mức đúng phải từ 0 đến 100%");
       if (r.ai_status !== "done") fail(422, "Lần bốc này chưa có lời giải để đánh giá");
       r.accuracy = a;
+      r.rated_at = new Date().toISOString();
       save();
       return toResponse(r);
     }
@@ -233,6 +235,7 @@ function handle(method, path, body) {
         by_spread: group((r) => spreads[r.spread_id - 1].name),
         by_topic: group((r) => part(r, /Chủ đề ([^:]+):/, "chung")),
         by_persona: group((r) => part(r, /^Tôi là ([^.]+)\./, "không nói rõ")),
+        by_timing: group((r) => (!r.rated_at ? "Không rõ thời điểm" : new Date(r.rated_at) - new Date(r.created_at) >= 86400000 ? "Chấm lại sau từ 1 ngày" : "Chấm ngay khi đọc")),
         by_version: [{ name: "mock", rated: rated.length, average: avg(rated.map((r) => r.accuracy)) }],
         by_day,
       };

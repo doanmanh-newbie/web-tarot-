@@ -224,3 +224,17 @@ def test_delete_removes_from_history_but_keeps_quota_used(ctx):
 def test_unknown_reading_is_404(ctx):
     headers = ctx.auth_header()
     assert ctx.client.get("/readings/999", headers=headers).status_code == 404
+
+
+def test_stream_interpretation_sends_text_then_saves_it(ctx):
+    ctx.seed()
+    headers = ctx.auth_header()
+    rid = ctx.client.post(
+        "/readings?interpret=false", json={"spread_id": THREE, "question": "Công việc?"}, headers=headers
+    ).json()["id"]
+    res = ctx.client.post(f"/readings/{rid}/interpret/stream", headers=headers)
+    assert res.status_code == 200 and res.text == "Lời diễn giải thử nghiệm"
+    saved = ctx.client.get(f"/readings/{rid}", headers=headers).json()  # lưu xong khi luồng kết thúc
+    assert saved["ai_status"] == "done" and saved["ai_interpretation"] == "Lời diễn giải thử nghiệm"
+    intruder = ctx.auth_header(email="intruder@example.com")
+    assert ctx.client.post(f"/readings/{rid}/interpret/stream", headers=intruder).status_code == 404

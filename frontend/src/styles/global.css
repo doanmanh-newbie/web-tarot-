@@ -273,6 +273,14 @@ label { display: block; margin-bottom: 14px; font-size: 0.92rem; color: var(--mu
 .ask-row input:focus-visible { outline: none; }
 .ask-row .btn { white-space: nowrap; }
 .ask-row .ask-persona { align-self: center; }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.example { font: inherit; font-size: 0.8rem; color: var(--muted); background: none; border: 1px dashed var(--gold-2); border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+.example:hover, .example:focus-visible { color: var(--gold); border-style: solid; }
+.hint { color: var(--gold); text-align: center; margin: 0; }
+.recheck { max-width: 640px; margin: 0 auto 20px; text-align: left; }
+.recheck .question { font-size: 1.05rem; }
+.card-ref { font: inherit; color: var(--gold); background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.card-ref:hover, .card-ref:focus-visible { text-decoration-style: solid; }
 .ask-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 
 .draw-meta { width: min(1100px, calc(100% - 32px)); text-align: center; }
@@ -464,6 +472,7 @@ span.slot { cursor: default; }
 .history-page .segmented.filters { justify-content: flex-start; max-width: none; margin: 8px 0 16px; }
 .h-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
 .history-item .question { margin: 0; font-size: 1.25rem; }
+.question-tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 4px; }
 .h-cards { list-style: none; padding: 0; margin: 0; display: flex; gap: 12px; flex-wrap: wrap; }
 .h-cards li { width: 92px; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
 .h-cards img { width: 100%; aspect-ratio: 7 / 12; object-fit: cover; border-radius: 8px; box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45); }
@@ -641,3 +650,6 @@ span.slot { cursor: default; }
 .dist-bar { width: min(100%, 48px); min-height: 2px; border-radius: 4px 4px 0 0; background: var(--gold); }
 .dist-n { font-size: 0.85rem; color: var(--text); margin-bottom: 4px; }
 .dist-x { position: absolute; bottom: -20px; font-size: 0.72rem; color: var(--muted); white-space: nowrap; }
+.interp-live .pre-wrap:last-child::after { content: "▍"; color: var(--gold); animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .interp-live .pre-wrap:last-child::after { animation: none; } }

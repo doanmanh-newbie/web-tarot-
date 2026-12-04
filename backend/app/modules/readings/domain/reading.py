@@ -28,3 +28,4 @@ class Reading:
     created_at: datetime | None = None
     prompt_version: str | None = None  # phiên bản prompt sinh ra lời giải; None = trước khi có cột này
     accuracy: int | None = None  # người dùng tự chấm lời giải đúng bao nhiêu % (0-100); None = chưa chấm
+    rated_at: datetime | None = None  # lúc chấm gần nhất; so với created_at biết chấm ngay hay chấm lại sau

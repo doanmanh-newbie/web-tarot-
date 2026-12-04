@@ -1,4 +1,5 @@
 from fastapi import APIRouter, Depends, Query, Response
+from fastapi.responses import StreamingResponse
 
 from app.modules.auth.domain.user import Role, User
 from app.modules.auth.presentation.dependencies import get_current_user, require_admin
@@ -58,6 +59,17 @@ def interpret_reading(
     """Diễn giải một reading: lần đầu (sau khi bốc với interpret=false) hoặc giải lại khi AI lỗi.
     Không bốc lại bài, không tính thêm lượt."""
     return ReadingResponse.from_details(use_case.execute(reading_id, user.id))
+
+
+@router.post("/{reading_id}/interpret/stream")
+def stream_interpretation(
+    reading_id: int,
+    user: User = Depends(get_current_user),
+    use_case: InterpretReading = Depends(get_interpret_reading),
+) -> StreamingResponse:
+    """Như /interpret nhưng trả chữ dần (text/plain) để người dùng đọc ngay khi AI đang viết.
+    Luồng kết thúc thì lời giải đã được lưu; client gọi GET /readings/{id} để lấy bản lưu và ai_status."""
+    return StreamingResponse(use_case.stream(reading_id, user.id), media_type="text/plain; charset=utf-8")
 
 
 @router.put("/{reading_id}/rating", response_model=ReadingResponse)

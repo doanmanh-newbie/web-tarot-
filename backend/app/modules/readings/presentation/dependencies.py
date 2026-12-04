@@ -110,8 +110,9 @@ def get_get_reading(
 def get_rate_reading(
     readings: ReadingRepository = Depends(get_reading_repository),
     builder: ReadingDetailsBuilder = Depends(get_details_builder),
+    clock: Clock = Depends(get_clock),
 ) -> RateReading:
-    return RateReading(readings, builder)
+    return RateReading(readings, builder, clock)
 
 
 def get_accuracy_stats(

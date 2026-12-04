@@ -89,13 +89,13 @@ class FakeReadingRepository(ReadingRepository, ReadingCounter):
 
     def list_interpreted(self):
         return [
-            RatingRow(r.spread_id, r.question, r.accuracy, r.created_at, r.prompt_version)
+            RatingRow(r.spread_id, r.question, r.accuracy, r.created_at, r.prompt_version, r.rated_at)
             for r in self.rows.values()
             if r.id not in self.deleted and r.ai_status is AIStatus.DONE
         ]
 
-    def update_accuracy(self, reading_id, accuracy):
-        self.rows[reading_id] = replace(self.rows[reading_id], accuracy=accuracy)
+    def update_accuracy(self, reading_id, accuracy, rated_at):
+        self.rows[reading_id] = replace(self.rows[reading_id], accuracy=accuracy, rated_at=rated_at)
         return self.rows[reading_id]
 
     def delete(self, reading_id):
@@ -124,5 +124,5 @@ def make_env(limit=3, ai_fails=False, now=None, deck_size=78, labels=("Qu√° kh·ª
         list=ListReadings(readings, builder),
         get=GetReading(readings, builder),
         delete=DeleteReading(readings),
-        rate=RateReading(readings, builder),
+        rate=RateReading(readings, builder, clock),
     )

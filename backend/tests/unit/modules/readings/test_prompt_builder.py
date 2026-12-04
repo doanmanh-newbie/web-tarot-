@@ -86,6 +86,17 @@ def test_prompt_includes_keywords_and_topic_meaning_when_present():
     assert "Từ khóa" not in build_user_prompt("q", "Ba lá", CARDS)
 
 
+def test_prompt_includes_card_imagery_only_when_present():
+    card = CardForPrompt("Thần Chết (Death)", "Lá duy nhất", "", False, "Kết thúc", imagery="Kỵ sĩ bộ xương")
+    assert "Hình ảnh trên lá: Kỵ sĩ bộ xương" in build_user_prompt("q", "Một lá", [card])
+    assert "Hình ảnh trên lá" not in build_user_prompt("q", "Ba lá", CARDS)
+
+
+def test_system_prompt_handles_vague_questions_concretely():
+    s = build_system_prompt()
+    assert "câu hỏi mơ hồ" in s and "Hình ảnh trên lá" in s
+
+
 def test_system_prompt_has_quality_rules():
     s = build_system_prompt()
     assert "nghiêng về có" in s          # câu hỏi có/không phải nêu xu hướng
@@ -97,3 +108,15 @@ def test_user_prompt_repeats_the_conditional_rule_before_the_question():
     p = build_user_prompt("q", "Ba lá", CARDS)
     assert p.index("dạng điều kiện") < p.index("<cau_hoi>")
     assert "Ví dụ SAI" in build_system_prompt()
+
+
+def test_prompt_shows_card_kind_and_overview_for_multi_card_spreads():
+    cards = [
+        CardForPrompt("Át Cốc (Ace of Cups)", "Lá 1", "", False, "m", arcana="Ẩn Phụ", suit="Cốc", element="Nước"),
+        CardForPrompt("Ba Cốc (Three of Cups)", "Lá 2", "", True, "m", arcana="Ẩn Phụ", suit="Cốc", element="Nước"),
+        CardForPrompt("Mặt Trời (The Sun)", "Lá thứ ba", "", False, "m", arcana="Ẩn Chính", element="Lửa"),
+    ]
+    p = build_user_prompt("q", "Ba lá tự do", cards)
+    assert "Át Cốc (Ace of Cups) - XUÔI [Ẩn Phụ, chất Cốc, Nước]" in p
+    assert "Tổng quan bộ lá: 2 Ẩn Phụ, 1 Ẩn Chính; 2 lá Cốc; nguyên tố 2 Nước, 1 Lửa; 2 xuôi, 1 ngược" in p
+    assert "Tổng quan" not in build_user_prompt("q", "Một lá", cards[:1])

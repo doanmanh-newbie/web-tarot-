@@ -6,6 +6,7 @@ import { loadLocalHistory, removeLocalHistory } from "../api/localHistory.js";
 import { YES_NO_VI } from "../components/CardDetail.jsx";
 import LoadingState from "../components/LoadingState.jsx";
 import ErrorMessage from "../components/ErrorMessage.jsx";
+import Question from "../components/Question.jsx";
 
 const PAGE = 20;
 const KIND_VI = { reading: "Hỏi bài", day: "Lá hôm nay", week: "Lá tuần này", month: "Lá tháng này", year: "Lá năm nay", yesno: "Yes/No" };
@@ -114,7 +115,7 @@ export default function HistoryPage() {
 
               {x.kind === "reading" ? (
                 <>
-                  <p className="question">“{x.question}”</p>
+                  <Question text={x.question} as="p" />
                   <CardThumbs
                     cards={x.cards.map((c) => ({ image_url: c.card.image_url, name: c.card.name_vi, label: c.position_label, reversed: c.is_reversed }))}
                   />

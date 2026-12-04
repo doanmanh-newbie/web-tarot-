@@ -143,6 +143,7 @@ export default function AdminStatsPage() {
         </section>
 
         <GroupBars title="Theo phiên bản prompt (trước / sau khi sửa)" items={stats.by_version ?? []} />
+        <GroupBars title="Chấm ngay khi đọc / chấm lại sau vài ngày" items={stats.by_timing ?? []} />
         <GroupBars title="Theo kiểu trải bài" items={stats.by_spread} />
         <GroupBars title="Theo chủ đề" items={stats.by_topic} />
         <GroupBars title="Theo đối tượng người hỏi" items={stats.by_persona} />
